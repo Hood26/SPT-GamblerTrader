@@ -1,0 +1,836 @@
+// This file stores all possible attachments that can be pulled from during weapon attachment randomization
+{
+  "ModCategories": [
+    // Late Game Weapons
+    {
+      "AssaultRifle_Sights": [
+        // Collimator
+        "58491f3324597764bc48fa02", // EOTech XPS3-0 holographic sight
+        "584924ec24597768f12ae244", // EOTech XPS3-2 holographic sight
+        "59f9d81586f7744c7506ee62", // Vortex Razor AMG UH-1 holographic sight
+        "60a23797a37c940de7062d02", // SIG Sauer ROMEO8T reflex sight
+        "655f13e0a246670fb0373245", // Wilcox BOSS Xe reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "5c07dd120db834001c39092d", // EOTech HHS-1 hybrid sight
+        "570fd721d2720bc5458b4596", // Walther MRS reflex sight
+        "5d2da1e948f035477b1ce2ba", // Trijicon SRS-02 reflex sight
+        "64785e7c19d732620e045e15", // ELCAN Specter HCO holographic sight
+        "68a5ab09c44fa287ba0a97b5", // FALKE LE reflex sight
+        "57adff4f24597737f373b6e6", // SIG Sauer BRAVO4 4x30 scope
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "544a3a774bdc2d3a388b4567", // Leupold Mark 4 HAMR 4x24 DeltaPoint hybrid assault scope
+        "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+
+        // variable scope mounts
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5a37ca54c4a282000d72296a", // JP Enterprises Flat-Top 30mm ring scope mount
+
+        "58d2664f86f7747fec5834f6", // DeltaPoint Cross Slot Mount base
+        "5a33b2c9c4a282000c5a9511", // Trijicon RMR low profile mount
+        "577d128124597739d65d0e56", // Burris FastFire Weaver Base
+
+        // mount for m16 sight generation
+        "68a63d1522b1e0bd360afe67", // AR-15 ProMag Delta Style scope mount
+
+        // Sights that will fit into dovetails like opsks
+        // These sights will never generate with the current weapon data
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82343a2e221644f31c0611"  // BelOMO PSO-1M2 4x24 scop
+      ],
+      "SniperRifle_Sights": [
+        "58491f3324597764bc48fa02", // EOTech XPS3-0 holographic sight
+        "59f9d81586f7744c7506ee62", // Vortex Razor AMG UH-1 holographic sight
+        "57adff4f24597737f373b6e6", // SIG Sauer BRAVO4 4x30 scope
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        "544a3a774bdc2d3a388b4567", // Leupold Mark 4 HAMR 4x24 DeltaPoint hybrid assault scope
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5a37ca54c4a282000d72296a", // JP Enterprises Flat-Top 30mm ring scope mount
+        "5a37ca54c4a282000d72296a", // JP Enterprises Flat-Top 30mm ring scope mount
+        "5a37ca54c4a282000d72296a", // JP Enterprises Flat-Top 30mm ring scope mount
+        "5a37ca54c4a282000d72296a", // JP Enterprises Flat-Top 30mm ring scope mount
+        "5a37ca54c4a282000d72296a", // JP Enterprises Flat-Top 30mm ring scope mount
+        "5a37ca54c4a282000d72296a"  // JP Enterprises Flat-Top 30mm ring scope mount
+      ],
+      "MarksmanRifle_Sights": [
+         // Collimator
+        "58491f3324597764bc48fa02", // EOTech XPS3-0 holographic sight
+        "59f9d81586f7744c7506ee62", // Vortex Razor AMG UH-1 holographic sight
+        "57adff4f24597737f373b6e6", // SIG Sauer BRAVO4 4x30 scope
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        "544a3a774bdc2d3a388b4567", // Leupold Mark 4 HAMR 4x24 DeltaPoint hybrid assault scope
+        // variable sight mounts
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5a37ca54c4a282000d72296a", // JP Enterprises Flat-Top 30mm ring scope mount
+        // Duplicate
+        "58491f3324597764bc48fa02", // EOTech XPS3-0 holographic sight
+        "59f9d81586f7744c7506ee62", // Vortex Razor AMG UH-1 holographic sight
+        "57adff4f24597737f373b6e6", // SIG Sauer BRAVO4 4x30 scope
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        "544a3a774bdc2d3a388b4567", // Leupold Mark 4 HAMR 4x24 DeltaPoint hybrid assault scope
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5a37ca54c4a282000d72296a", // JP Enterprises Flat-Top 30mm ring scope mount
+
+        // compact sights
+        "58d2664f86f7747fec5834f6", // DeltaPoint Cross Slot Mount base
+        "5a33b2c9c4a282000c5a9511", // Trijicon RMR low profile mount
+        "577d128124597739d65d0e56", // Burris FastFire Weaver Base
+
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82343a2e221644f31c0611"  // BelOMO PSO-1M2 4x24 scop
+      ],
+      "All_Sights": [
+        "58491f3324597764bc48fa02", // EOTech XPS3-0 holographic sight
+        "584924ec24597768f12ae244", // EOTech XPS3-2 holographic sight
+        "59f9d81586f7744c7506ee62", // Vortex Razor AMG UH-1 holographic sight
+        "655f13e0a246670fb0373245", // Wilcox BOSS Xe reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "5c07dd120db834001c39092d", // EOTech HHS-1 hybrid sight
+        "570fd721d2720bc5458b4596", // Walther MRS reflex sight
+        "5d2da1e948f035477b1ce2ba", // Trijicon SRS-02 reflex sight
+        "64785e7c19d732620e045e15", // ELCAN Specter HCO holographic sight
+        "68a5ab09c44fa287ba0a97b5", // FALKE LE reflex sight
+        "58d2664f86f7747fec5834f6", // DeltaPoint Cross Slot Mount base
+        "5a33b2c9c4a282000c5a9511", // Trijicon RMR low profile mount
+        "577d128124597739d65d0e56", // Burris FastFire Weaver Base
+
+        // variable scope mounts
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82343a2e221644f31c0611" // BelOMO PSO-1M2 4x24 scop
+      ],
+      "Variable_Scopes": [
+        "5b3b99475acfc432ff4dcbee", // EOTech Vudu 1-6x24 30mm riflescope
+        "5b3b99475acfc432ff4dcbee", // EOTech Vudu 1-6x24 30mm riflescope
+        "618ba27d9008e4636a67f61d", // Vortex Razor HD Gen.2 1-6x24 30mm riflescope
+        "618ba27d9008e4636a67f61d", // Vortex Razor HD Gen.2 1-6x24 30mm riflescope
+        "6567e7681265c8a131069b0f", // SIG Sauer TANGO6T 1-6x24 30mm riflescope
+        "5b2388675acfc4771e1be0be" // Burris FullField TAC30 1-4x24 30mm riflescope
+      ],
+      "Flashlights": [
+        "56def37dd2720bec348b456a", // SureFire X400 Ultra tactical flashlight with laser
+        "56def37dd2720bec348b456a", // SureFire X400 Ultra tactical flashlight with laser
+        "56def37dd2720bec348b456a", // SureFire X400 Ultra tactical flashlight with laser
+        "5cc9c20cd7f00c001336c65d", // NcSTAR Tactical Blue Laser
+        "5cc9c20cd7f00c001336c65d", // NcSTAR Tactical Blue Laser
+        "5cc9c20cd7f00c001336c65d", // NcSTAR Tactical Blue Laser
+        "6272370ee4013c5d7e31f418", // Olight Baldr Pro tactical flashlight with laser
+        "6272370ee4013c5d7e31f418", // Olight Baldr Pro tactical flashlight with laser
+        "6272370ee4013c5d7e31f418", // Olight Baldr Pro tactical flashlight with laser
+        "5b07dd285acfc4001754240d", // Steiner LAS/TAC 2 tactical flashlight
+        "5b07dd285acfc4001754240d", // Steiner LAS/TAC 2 tactical flashlight
+        "5a7b483fe899ef0016170d15", // SureFire XC1 tactical flashlight
+        "644a3df63b0b6f03e101e065", // B.E. Meyers MAWL-C1+ tactical device
+        "57fd23e32459772d0805bcf1", // Holosun LS321 Tactical device
+        // mounts
+        "646f6322f43d0c5d62063715", // Zenit KR-2 old gen mount (mod_tactical)
+        "689c8981bce76ccfbf01862f", // SureFire M600 Scout Light Thumbscrew Mount (mod_tactical)
+        "57d17e212459775a1179a0f5"  // Kiba Arms 25mm accessory ring mount (mod_flashlight)
+      ],
+      "Foregrips": [
+        "5b057b4f5acfc4771e1bd3e9", // Stark SE-5 Express Forward foregrip
+        "5b057b4f5acfc4771e1bd3e9", // Stark SE-5 Express Forward foregrip
+        "5c1cd46f2e22164bef5cfedb", // Zenit RK-1 tactical foregrip on B-25U mount
+        "588226d124597767ad33f787", // Magpul AFG tactical foregrip (Black)
+        "59f8a37386f7747af3328f06", // Fortis Shift tactical foregrip
+        "59fc48e086f77463b1118392", // Magpul RVG foregrip (Black)
+        "5c1bc4812e22164bef5cfde7", // Zenit RK-0 tactical foregrip
+        "5c1bc5612e221602b5429350", // Zenit RK-1 tactical foregrip
+        "5c1bc5af2e221602b412949b", // Zenit RK-2 tactical foregrip
+        "5c1bc5fb2e221602b1779b32", // Zenit RK-4 tactical foregrip
+        "5c1bc7432e221602b412949d", // Zenit RK-5 tactical foregrip
+        "5c1bc7752e221602b1779b34", // Zenit RK-6 tactical foregrip
+        "665d5d9e338229cfd6078da1", // BCM GUNFIGHTER MOD 3 M-LOK foregrip (Black)
+        "5c791e872e2216001219c40a", // Strike Industries Cobra Tactical foregrip
+        "5f6340d3ca442212f4047eb2" // Tactical Dynamics Skeletonized Foregrip
+      ]
+    },
+    // Mid Game Weapons
+    {
+      "AssaultRifle_Sights": [
+        // Collimator
+        "58491f3324597764bc48fa02", // EOTech XPS3-0 holographic sight
+        "584924ec24597768f12ae244", // EOTech XPS3-2 holographic sight
+        "59f9d81586f7744c7506ee62", // Vortex Razor AMG UH-1 holographic sight
+        "60a23797a37c940de7062d02", // SIG Sauer ROMEO8T reflex sight
+        "655f13e0a246670fb0373245", // Wilcox BOSS Xe reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "5c07dd120db834001c39092d", // EOTech HHS-1 hybrid sight
+        "570fd721d2720bc5458b4596", // Walther MRS reflex sight
+        "5d2da1e948f035477b1ce2ba", // Trijicon SRS-02 reflex sight
+        "64785e7c19d732620e045e15", // ELCAN Specter HCO holographic sight
+        "57adff4f24597737f373b6e6", // SIG Sauer BRAVO4 4x30 scope
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "544a3a774bdc2d3a388b4567", // Leupold Mark 4 HAMR 4x24 DeltaPoint hybrid assault scope
+        "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+
+        // variable scope mounts
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+
+        "58d2664f86f7747fec5834f6", // DeltaPoint Cross Slot Mount base
+        "5a33b2c9c4a282000c5a9511", // Trijicon RMR low profile mount
+        "577d128124597739d65d0e56", // Burris FastFire Weaver Base
+
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82343a2e221644f31c0611" // BelOMO PSO-1M2 4x24 scope
+      ],
+      "SniperRifle_Sights": [
+        "58491f3324597764bc48fa02", // EOTech XPS3-0 holographic sight
+        "59f9d81586f7744c7506ee62", // Vortex Razor AMG UH-1 holographic sight
+        "57adff4f24597737f373b6e6", // SIG Sauer BRAVO4 4x30 scope
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        "544a3a774bdc2d3a388b4567", // Leupold Mark 4 HAMR 4x24 DeltaPoint hybrid assault scope
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5a37ca54c4a282000d72296a", // JP Enterprises Flat-Top 30mm ring scope mount
+        "5a37ca54c4a282000d72296a", // JP Enterprises Flat-Top 30mm ring scope mount
+        "5a37ca54c4a282000d72296a", // JP Enterprises Flat-Top 30mm ring scope mount
+        "5a37ca54c4a282000d72296a", // JP Enterprises Flat-Top 30mm ring scope mount
+
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82343a2e221644f31c0611" // BelOMO PSO-1M2 4x24 scope
+      ],
+      "MarksmanRifle_Sights": [
+        // Collimator
+        "58491f3324597764bc48fa02", // EOTech XPS3-0 holographic sight
+        "59f9d81586f7744c7506ee62", // Vortex Razor AMG UH-1 holographic sight
+        "57adff4f24597737f373b6e6", // SIG Sauer BRAVO4 4x30 scope
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        "544a3a774bdc2d3a388b4567", // Leupold Mark 4 HAMR 4x24 DeltaPoint hybrid assault scope
+        // variable sight mounts
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        // Duplicate
+        "58491f3324597764bc48fa02", // EOTech XPS3-0 holographic sight
+        "59f9d81586f7744c7506ee62", // Vortex Razor AMG UH-1 holographic sight
+        "57adff4f24597737f373b6e6", // SIG Sauer BRAVO4 4x30 scope
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        "544a3a774bdc2d3a388b4567", // Leupold Mark 4 HAMR 4x24 DeltaPoint hybrid assault scope
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+
+        // compact sights
+        "58d2664f86f7747fec5834f6", // DeltaPoint Cross Slot Mount base
+        "5a33b2c9c4a282000c5a9511", // Trijicon RMR low profile mount
+        "577d128124597739d65d0e56", // Burris FastFire Weaver Base
+
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82343a2e221644f31c0611" // BelOMO PSO-1M2 4x24 scope
+      ],
+      "All_Sights": [
+        "58491f3324597764bc48fa02", // EOTech XPS3-0 holographic sight
+        "584924ec24597768f12ae244", // EOTech XPS3-2 holographic sight
+        "59f9d81586f7744c7506ee62", // Vortex Razor AMG UH-1 holographic sight
+        "655f13e0a246670fb0373245", // Wilcox BOSS Xe reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "5c07dd120db834001c39092d", // EOTech HHS-1 hybrid sight
+        "570fd721d2720bc5458b4596", // Walther MRS reflex sight
+        "5d2da1e948f035477b1ce2ba", // Trijicon SRS-02 reflex sight
+        "64785e7c19d732620e045e15", // ELCAN Specter HCO holographic sight
+        "68a5ab09c44fa287ba0a97b5", // FALKE LE reflex sight
+        "58d2664f86f7747fec5834f6", // DeltaPoint Cross Slot Mount base
+        "5a33b2c9c4a282000c5a9511", // Trijicon RMR low profile mount
+        "577d128124597739d65d0e56", // Burris FastFire Weaver Base
+
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82343a2e221644f31c0611" // BelOMO PSO-1M2 4x24 scop
+      ],
+      "Variable_Scopes": [
+        "5b3b99475acfc432ff4dcbee", // EOTech Vudu 1-6x24 30mm riflescope
+        "5b3b99475acfc432ff4dcbee", // EOTech Vudu 1-6x24 30mm riflescope
+        "6567e7681265c8a131069b0f", // SIG Sauer TANGO6T 1-6x24 30mm riflescope
+        "6567e7681265c8a131069b0f", // SIG Sauer TANGO6T 1-6x24 30mm riflescope
+        "5b2388675acfc4771e1be0be", // Burris FullField TAC30 1-4x24 30mm riflescope
+        "5b2388675acfc4771e1be0be", // Burris FullField TAC30 1-4x24 30mm riflescope
+        "5b2388675acfc4771e1be0be", // Burris FullField TAC30 1-4x24 30mm riflescope
+        "618ba27d9008e4636a67f61d", // Vortex Razor HD Gen.2 1-6x24 30mm riflescope
+        "618ba27d9008e4636a67f61d" // Vortex Razor HD Gen.2 1-6x24 30mm riflescope
+      ],
+      "Flashlights": [
+        "56def37dd2720bec348b456a", // SureFire X400 Ultra tactical flashlight with laser
+        "56def37dd2720bec348b456a", // SureFire X400 Ultra tactical flashlight with laser
+        "56def37dd2720bec348b456a", // SureFire X400 Ultra tactical flashlight with laser
+        "5cc9c20cd7f00c001336c65d", // NcSTAR Tactical Blue Laser
+        "5cc9c20cd7f00c001336c65d", // NcSTAR Tactical Blue Laser
+        "5cc9c20cd7f00c001336c65d", // NcSTAR Tactical Blue Laser
+        "6272370ee4013c5d7e31f418", // Olight Baldr Pro tactical flashlight with laser
+        "6272370ee4013c5d7e31f418", // Olight Baldr Pro tactical flashlight with laser
+        "6272370ee4013c5d7e31f418", // Olight Baldr Pro tactical flashlight with laser
+        "5b07dd285acfc4001754240d", // Steiner LAS/TAC 2 tactical flashlight
+        "5b07dd285acfc4001754240d", // Steiner LAS/TAC 2 tactical flashlight
+        "5a7b483fe899ef0016170d15", // SureFire XC1 tactical flashlight
+        "644a3df63b0b6f03e101e065", // B.E. Meyers MAWL-C1+ tactical device
+        "57fd23e32459772d0805bcf1", // Holosun LS321 Tactical device
+        // mounts
+        "646f6322f43d0c5d62063715", // Zenit KR-2 old gen mount (mod_tactical)
+        "689c8981bce76ccfbf01862f", // SureFire M600 Scout Light Thumbscrew Mount (mod_tactical)
+        "57d17e212459775a1179a0f5" // Kiba Arms 25mm accessory ring mount (mod_flashlight)
+      ],
+      "Foregrips": [
+        "59fc48e086f77463b1118392", // Magpul RVG foregrip (Black)
+        "59fc48e086f77463b1118392", // Magpul RVG foregrip (Black)
+        "5c1bc4812e22164bef5cfde7", // Zenit RK-0 tactical foregrip
+        "5c1bc4812e22164bef5cfde7", // Zenit RK-0 tactical foregrip
+        "5c791e872e2216001219c40a", // Strike Industries Cobra Tactical foregrip
+        "5c791e872e2216001219c40a", // Strike Industries Cobra Tactical foregrip
+        "588226d124597767ad33f787", // Magpul AFG tactical foregrip (Black)
+        "588226d124597767ad33f787", // Magpul AFG tactical foregrip (Black)
+        "5b057b4f5acfc4771e1bd3e9", // Stark SE-5 Express Forward foregrip
+        "5c1cd46f2e22164bef5cfedb", // Zenit RK-1 tactical foregrip on B-25U mount
+        "59f8a37386f7747af3328f06", // Fortis Shift tactical foregrip
+        "5c1bc5612e221602b5429350", // Zenit RK-1 tactical foregrip
+        "5c1bc5af2e221602b412949b", // Zenit RK-2 tactical foregrip
+        "5c1bc5fb2e221602b1779b32", // Zenit RK-4 tactical foregrip
+        "5c1bc7432e221602b412949d", // Zenit RK-5 tactical foregrip
+        "5c1bc7752e221602b1779b34", // Zenit RK-6 tactical foregrip
+        "665d5d9e338229cfd6078da1", // BCM GUNFIGHTER MOD 3 M-LOK foregrip (Black)
+        "5f6340d3ca442212f4047eb2" // Tactical Dynamics Skeletonized Foregrip
+      ]
+    },
+    // Early Game Weapons
+    {
+      "AssaultRifle_Sights": [
+        // Collimator
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "57ae0171245977343c27bfcf", // BelOMO PK-06 reflex sight
+        "57ae0171245977343c27bfcf", // BelOMO PK-06 reflex sight
+        "570fd6c2d2720bc6458b457f", // EOTech 553 holographic sight
+        "6165ac8c290d254f5e6b2f6c", // Leapers UTG reflex sight
+        "570fd721d2720bc5458b4596", // Walther MRS reflex sight
+        "5d2da1e948f035477b1ce2ba", // Trijicon SRS-02 reflex sight
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        // variable scope mounts
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        // short sight mounts
+        "577d128124597739d65d0e56", // Burris FastFire Weaver Base
+
+        // mount for m16 sight generation
+        "68a63d1522b1e0bd360afe67", // AR-15 ProMag Delta Style scope mount
+
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "618a5d5852ecee1505530b2a", // NPZ PK1 Obzor dovetail reflex sight
+        "5cf638cbd7f00c06595bc936", // NPZ USP-1 Tyulpan 4x scope
+        "5a7c74b3e899ef0014332c29" // NSPU-M 3.5x dovetail night vision scope
+      ],
+      "SniperRifle_Sights": [
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        // Most Common Scope Mounts
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5c86592b2e2216000e69e77c", // IEA Mil-Optics KH/F 34mm one-piece magmount
+
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "618a5d5852ecee1505530b2a", // NPZ PK1 Obzor dovetail reflex sight
+        "5cf638cbd7f00c06595bc936", // NPZ USP-1 Tyulpan 4x scope
+        "5a7c74b3e899ef0014332c29" // NSPU-M 3.5x dovetail night vision scope
+      ],
+      "MarksmanRifle_Sights": [
+        // Collimator
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "57ae0171245977343c27bfcf", // BelOMO PK-06 reflex sight
+        "570fd6c2d2720bc6458b457f", // EOTech 553 holographic sight
+        "6165ac8c290d254f5e6b2f6c", // Leapers UTG reflex sight
+        "570fd721d2720bc5458b4596", // Walther MRS reflex sight
+        "5d2da1e948f035477b1ce2ba", // Trijicon SRS-02 reflex sight
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        // variable scope mounts
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5c86592b2e2216000e69e77c", // IEA Mil-Optics KH/F 34mm one-piece magmount
+        "5c86592b2e2216000e69e77c", // IEA Mil-Optics KH/F 34mm one-piece magmount
+        "5c86592b2e2216000e69e77c", // IEA Mil-Optics KH/F 34mm one-piece magmount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        // short sight mounts
+        "577d128124597739d65d0e56", // Burris FastFire Weaver Base
+
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "618a5d5852ecee1505530b2a", // NPZ PK1 Obzor dovetail reflex sight
+        "5cf638cbd7f00c06595bc936", // NPZ USP-1 Tyulpan 4x scope
+        "5a7c74b3e899ef0014332c29" // NSPU-M 3.5x dovetail night vision scope
+      ],
+      "All_Sights": [
+        // Collimator
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "57ae0171245977343c27bfcf", // BelOMO PK-06 reflex sight
+        "57ae0171245977343c27bfcf", // BelOMO PK-06 reflex sight
+        "570fd6c2d2720bc6458b457f", // EOTech 553 holographic sight
+        "6165ac8c290d254f5e6b2f6c", // Leapers UTG reflex sight
+        "570fd721d2720bc5458b4596", // Walther MRS reflex sight
+        "5d2da1e948f035477b1ce2ba", // Trijicon SRS-02 reflex sight
+        // short sight mounts
+        "577d128124597739d65d0e56", // Burris FastFire Weaver Base
+
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "618a5d5852ecee1505530b2a", // NPZ PK1 Obzor dovetail reflex sight
+        "5cf638cbd7f00c06595bc936", // NPZ USP-1 Tyulpan 4x scope
+        "5a7c74b3e899ef0014332c29" // NSPU-M 3.5x dovetail night vision scope
+      ],
+      "Variable_Scopes": [
+        "5dff772da3651922b360bf91", // VOMZ Pilad 4x32 25.4mm riflescope
+        "5b2388675acfc4771e1be0be", // Burris FullField TAC30 1-4x24 30mm riflescope
+        "5b2388675acfc4771e1be0be", // Burris FullField TAC30 1-4x24 30mm riflescope
+        "5b2388675acfc4771e1be0be", // Burris FullField TAC30 1-4x24 30mm riflescope
+        "5b2388675acfc4771e1be0be", // Burris FullField TAC30 1-4x24 30mm riflescope
+        "5b2388675acfc4771e1be0be", // Burris FullField TAC30 1-4x24 30mm riflescope
+        "56ea70acd2720b844b8b4594", // Hensoldt FF 4-16x56 34mm riflescope
+        "57c5ac0824597754771e88a9", // March Tactical 3-24x42 FFP 30mm riflescope
+        "5a37cb10c4a282329a73b4e7", // Leupold Mark 4 LR 6.5-20x50 30mm riflescope
+        "5aa66be6e5b5b0214e506e97" // Nightforce ATACR 7-35x56 34mm riflescope
+      ],
+      "Flashlights": [
+        "56def37dd2720bec348b456a", // SureFire X400 Ultra tactical flashlight with laser
+        "5cc9c20cd7f00c001336c65d", // NcSTAR Tactical Blue Laser
+        "5b07dd285acfc4001754240d", // Steiner LAS/TAC 2 tactical flashlight
+        "5a7b483fe899ef0016170d15", // SureFire XC1 tactical flashlight
+        "560d657b4bdc2da74d8b4572", // Zenit Klesch-2P flashlight with laser
+        "560d657b4bdc2da74d8b4572", // Zenit Klesch-2P flashlight with laser
+        "5a5f1ce64f39f90b401987bc", // Zenit Klesch-2IKS IR illuminator with laser
+        "5a5f1ce64f39f90b401987bc", // Zenit Klesch-2IKS IR illuminator with laser
+        // mounts
+        "689c8981bce76ccfbf01862f", // SureFire M600 Scout Light Thumbscrew Mount (mod_tactical)
+        "57d17e212459775a1179a0f5" // Kiba Arms 25mm accessory ring mount (mod_flashlight)
+      ],
+      "Foregrips": [
+        "59fc48e086f77463b1118392", // Magpul RVG foregrip (Black)
+        "5c1bc4812e22164bef5cfde7", // Zenit RK-0 tactical foregrip
+        "5c791e872e2216001219c40a", // Strike Industries Cobra Tactical foregrip
+        "588226d124597767ad33f787", // Magpul AFG tactical foregrip (Black)
+        "558032614bdc2de7118b4585", // TangoDown Stubby BGV-MK46K foregrip (Black)
+        "58c157c886f774032749fb06", // TangoDown Stubby BGV-MK46K foregrip (Stealth Grey)
+        "591af28e86f77414a27a9e1d", // Viking Tactics UVG tactical foregrip
+        "5c1bc5fb2e221602b1779b32", // Zenit RK-4 tactical foregrip
+        "5c1bc7752e221602b1779b34", // Zenit RK-6 tactical foregrip
+        "5c87ca002e221600114cb150", // KAC vertical foregrip
+        "5cf4fb76d7f00c065703d3ac", // RTM Pillau tactical foregrip
+        "5c7fc87d2e221644f31c0298", // BCM GUNFIGHTER MOD 3 vertical foregrip
+        "64806bdd26c80811d408d37a", // RTM Osovets P-2 tactical foregrip
+        "661e52e29c8b4dadef008577" // TangoDown BGV-QDITI foregrip (Black)
+      ]
+    },
+    // Scav Weapons
+    {
+      "AssaultRifle_Sights": [
+        // Collimator
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "57ae0171245977343c27bfcf", // BelOMO PK-06 reflex sight
+        "57ae0171245977343c27bfcf", // BelOMO PK-06 reflex sight
+        "57ae0171245977343c27bfcf", // BelOMO PK-06 reflex sight
+        "570fd6c2d2720bc6458b457f", // EOTech 553 holographic sight
+        "6165ac8c290d254f5e6b2f6c", // Leapers UTG reflex sight
+        "570fd721d2720bc5458b4596", // Walther MRS reflex sight
+        "5d2da1e948f035477b1ce2ba", // Trijicon SRS-02 reflex sight
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        // variable scope mounts
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "618a5d5852ecee1505530b2a", // NPZ PK1 Obzor dovetail reflex sight
+        "5cf638cbd7f00c06595bc936", // NPZ USP-1 Tyulpan 4x scope
+        "5a7c74b3e899ef0014332c29", // NSPU-M 3.5x dovetail night vision scope
+        // short sight mounts
+        "577d128124597739d65d0e56" // Burris FastFire Weaver Base
+      ],
+      "SniperRifle_Sights": [
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        // Most Common Scope Mounts
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5c86592b2e2216000e69e77c", // IEA Mil-Optics KH/F 34mm one-piece magmount
+
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "618a5d5852ecee1505530b2a", // NPZ PK1 Obzor dovetail reflex sight
+        "5cf638cbd7f00c06595bc936", // NPZ USP-1 Tyulpan 4x scope
+        "5a7c74b3e899ef0014332c29" // NSPU-M 3.5x dovetail night vision scope
+      ],
+      "MarksmanRifle_Sights": [
+        // Collimator
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "57ae0171245977343c27bfcf", // BelOMO PK-06 reflex sight
+        "570fd6c2d2720bc6458b457f", // EOTech 553 holographic sight
+        "6165ac8c290d254f5e6b2f6c", // Leapers UTG reflex sight
+        "570fd721d2720bc5458b4596", // Walther MRS reflex sight
+        "5d2da1e948f035477b1ce2ba", // Trijicon SRS-02 reflex sight
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "57ac965c24597706be5f975c", // ELCAN SpecterDR 1x/4x scope
+        "5d2dc3e548f035404a1a4798", // Monstrum Tactical Compact Prism Scope 2x32
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        "5c0517910db83400232ffee5", // Valday PS-320 1/6x scope
+        // variable scope mounts
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "57c69dd424597774c03b7bbc", // Lobaev Arms 30mm scope mount
+        "5c86592b2e2216000e69e77c", // IEA Mil-Optics KH/F 34mm one-piece magmount
+        "5c86592b2e2216000e69e77c", // IEA Mil-Optics KH/F 34mm one-piece magmount
+        "5c86592b2e2216000e69e77c", // IEA Mil-Optics KH/F 34mm one-piece magmount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5b3b99265acfc4704b4a1afb", // Nightforce Magmount 30mm ring scope mount
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        "5dff77c759400025ea5150cf", // Leapers UTG 25mm ring scope mount
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "618a5d5852ecee1505530b2a", // NPZ PK1 Obzor dovetail reflex sight
+        "5cf638cbd7f00c06595bc936", // NPZ USP-1 Tyulpan 4x scope
+        "5a7c74b3e899ef0014332c29", // NSPU-M 3.5x dovetail night vision scope
+        // short sight mounts
+        "577d128124597739d65d0e56" // Burris FastFire Weaver Base
+      ],
+      "All_Sights": [
+        // Collimator
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "584984812459776a704a82a6", // VOMZ Pilad P1x42 Weaver reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "591c4efa86f7741030027726", // Axion Kobra EKP-8-18 reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "5c0505e00db834001b735073", // Valday PK-120 (1P87) reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "609a63b6e2ff132951242d09", // Valday Krechet reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "570fd79bd2720bc7458b4583", // OKP-7 reflex sight
+        "57ae0171245977343c27bfcf", // BelOMO PK-06 reflex sight
+        "57ae0171245977343c27bfcf", // BelOMO PK-06 reflex sight
+        "570fd6c2d2720bc6458b457f", // EOTech 553 holographic sight
+        "6165ac8c290d254f5e6b2f6c", // Leapers UTG reflex sight
+        "570fd721d2720bc5458b4596", // Walther MRS reflex sight
+        "5d2da1e948f035477b1ce2ba", // Trijicon SRS-02 reflex sight
+        // Sights that will fit into dovetails like opsks
+        // Sights that will fit into dovetails like opsks
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "5947db3f86f77447880cf76f", // Axion Kobra EKP-8-02 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "57486e672459770abd687134", // OKP-7 reflex sight (Dovetail)
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "6544d4187c5457729210d277", // Axion Kobra EKP-1S-03 reflex sight
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "5c82342f2e221644f31c060e", // BelOMO PSO-1 4x24 scope
+        "618a5d5852ecee1505530b2a", // NPZ PK1 Obzor dovetail reflex sight
+        "5cf638cbd7f00c06595bc936", // NPZ USP-1 Tyulpan 4x scope
+        "5a7c74b3e899ef0014332c29", // NSPU-M 3.5x dovetail night vision scope
+        // short sight mounts
+        "577d128124597739d65d0e56" // Burris FastFire Weaver Base
+      ],
+      "Variable_Scopes": [
+        "5dff772da3651922b360bf91", // VOMZ Pilad 4x32 25.4mm riflescope
+        "5b2388675acfc4771e1be0be", // Burris FullField TAC30 1-4x24 30mm riflescope
+        "5b2388675acfc4771e1be0be", // Burris FullField TAC30 1-4x24 30mm riflescope
+        "5b2388675acfc4771e1be0be", // Burris FullField TAC30 1-4x24 30mm riflescope
+        "56ea70acd2720b844b8b4594", // Hensoldt FF 4-16x56 34mm riflescope
+        "57c5ac0824597754771e88a9", // March Tactical 3-24x42 FFP 30mm riflescope
+        "5a37cb10c4a282329a73b4e7", // Leupold Mark 4 LR 6.5-20x50 30mm riflescope
+        "5aa66be6e5b5b0214e506e97" // Nightforce ATACR 7-35x56 34mm riflescope
+      ],
+      "Flashlights": [
+        "56def37dd2720bec348b456a", // SureFire X400 Ultra tactical flashlight with laser
+        "5cc9c20cd7f00c001336c65d", // NcSTAR Tactical Blue Laser
+        "5b07dd285acfc4001754240d", // Steiner LAS/TAC 2 tactical flashlight
+        "5a7b483fe899ef0016170d15", // SureFire XC1 tactical flashlight
+        "560d657b4bdc2da74d8b4572", // Zenit Klesch-2P flashlight with laser
+        "560d657b4bdc2da74d8b4572", // Zenit Klesch-2P flashlight with laser
+        "560d657b4bdc2da74d8b4572", // Zenit Klesch-2P flashlight with laser
+        "5a5f1ce64f39f90b401987bc", // Zenit Klesch-2IKS IR illuminator with laser
+        "5a5f1ce64f39f90b401987bc", // Zenit Klesch-2IKS IR illuminator with laser
+        "5a5f1ce64f39f90b401987bc", // Zenit Klesch-2IKS IR illuminator with laser
+        // mounts
+        "689c8981bce76ccfbf01862f", // SureFire M600 Scout Light Thumbscrew Mount (mod_tactical)
+        "57d17e212459775a1179a0f5" // Kiba Arms 25mm accessory ring mount (mod_flashlight)
+      ],
+      "Foregrips": [
+        "59fc48e086f77463b1118392", // Magpul RVG foregrip (Black)
+        "5c1bc4812e22164bef5cfde7", // Zenit RK-0 tactical foregrip
+        "5c791e872e2216001219c40a", // Strike Industries Cobra Tactical foregrip
+        "588226d124597767ad33f787", // Magpul AFG tactical foregrip (Black)
+        "558032614bdc2de7118b4585", // TangoDown Stubby BGV-MK46K foregrip (Black)
+        "58c157c886f774032749fb06", // TangoDown Stubby BGV-MK46K foregrip (Stealth Grey)
+        "591af28e86f77414a27a9e1d", // Viking Tactics UVG tactical foregrip
+        "5c1bc5fb2e221602b1779b32", // Zenit RK-4 tactical foregrip
+        "5c1bc7752e221602b1779b34", // Zenit RK-6 tactical foregrip
+        "5c87ca002e221600114cb150", // KAC vertical foregrip
+        "5cf4fb76d7f00c065703d3ac", // RTM Pillau tactical foregrip
+        "5c7fc87d2e221644f31c0298", // BCM GUNFIGHTER MOD 3 vertical foregrip
+        "64806bdd26c80811d408d37a", // RTM Osovets P-2 tactical foregrip
+        "661e52e29c8b4dadef008577" // TangoDown BGV-QDITI foregrip (Black)
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1214 @@
+{
+    "Items": {
+      "gambling_roubles_wallet": {
+        "_id": "67b7b98b4767af842e050000",
+        "_name": "gambling_roubles_wallet",
+        "prefab": "assets/content/items/barter/item_barter_walletwz/item_barter_walletwz.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Roubles Wallet",
+        "shortName": "Mystery Wallet",
+        "desc": "Wager your Roubles to win more or lose it all!\n==============================\n10K Roubles - {10K Roubles}%\n25K Roubles - {25K Roubles}%\n50K Roubles - {50K Roubles}%\n100K Roubles - {100K Roubles}%\n250K Roubles - {250K Roubles}%\n500K Roubles - {500K Roubles}%\n1 Million Roubles - {1 Million Roubles}%\n2 Million Roubles - {2 Million Roubles}%"
+      },
+      "gambling_coinflip_25k_roubles": {
+        "_id": "67b7b98b4767af842e050001",
+        "_name": "gambling_coinflip_25k_roubles",
+        "prefab": "assets/content/items/barter/item_barter_walletwz/item_barter_walletwz.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 25k Roubles",
+        "shortName": "Coinflip",
+        "desc": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - {0 Roubles}%\n50K Roubles - {50k Roubles}%"
+      },
+      "gambling_coinflip_50k_roubles": {
+        "_id": "67b7b98b4767af842e050002",
+        "_name": "gambling_coinflip_50k_roubles",
+        "prefab": "assets/content/items/barter/item_barter_walletwz/item_barter_walletwz.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 50k Roubles",
+        "shortName": "Coinflip",
+        "desc": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - {0 Roubles}%\n100K Roubles - {100k Roubles}%"
+      },
+      "gambling_coinflip_100k_roubles": {
+        "_id": "67b7b98b4767af842e050003",
+        "_name": "gambling_coinflip_100k_roubles",
+        "prefab": "assets/content/items/barter/item_barter_walletwz/item_barter_walletwz.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 100k Roubles",
+        "shortName": "Coinflip",
+        "desc": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - {0 Roubles}%\n200K Roubles - {200k Roubles}%"
+      },
+      "gambling_coinflip_250k_roubles": {
+        "_id": "67b7b98b4767af842e050004",
+        "_name": "gambling_coinflip_250k_roubles",
+        "prefab": "assets/content/items/barter/item_barter_walletwz/item_barter_walletwz.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 250k Roubles",
+        "shortName": "Coinflip",
+        "desc": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - {0 Roubles}%\n500K Roubles - {500k Roubles}%"
+      },
+      "gambling_coinflip_500k_roubles": {
+        "_id": "67b7b98b4767af842e050005",
+        "_name": "gambling_coinflip_500k_roubles",
+        "prefab": "assets/content/items/barter/item_barter_walletwz/item_barter_walletwz.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 500k Roubles",
+        "shortName": "Coinflip",
+        "desc": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - {0 Roubles}%\n1 Million Roubles - {1 Million Roubles}%"
+      },
+      "gambling_coinflip_1m_roubles": {
+        "_id": "67b7b98b4767af842e050006",
+        "_name": "gambling_coinflip_1m_roubles",
+        "prefab": "assets/content/items/barter/item_barter_walletwz/item_barter_walletwz.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 1 Million Roubles",
+        "shortName": "Coinflip",
+        "desc": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - {0 Roubles}%\n2 Million Roubles - {2 Million Roubles}%"
+      },
+      "gambling_coinflip_2.5m_roubles": {
+        "_id": "67b7b98b4767af842e050007",
+        "_name": "gambling_coinflip_2.5m_roubles",
+        "prefab": "assets/content/items/barter/item_barter_walletwz/item_barter_walletwz.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 2.5 Million Roubles",
+        "shortName": "Coinflip",
+        "desc": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - {0 Roubles}%\n5 Million Roubles - {5 Million Roubles}%"
+      },
+      "gambling_coinflip_5m_roubles": {
+        "_id": "67b7b98b4767af842e050008",
+        "_name": "gambling_coinflip_5m_roubles",
+        "prefab": "assets/content/items/barter/item_barter_walletwz/item_barter_walletwz.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 5 Million Roubles",
+        "shortName": "Coinflip",
+        "desc": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - {0 Roubles}%\n10 Million Roubles - {10 Million Roubles}%"
+      },
+      "gambling_coinflip_10m_roubles": {
+        "_id": "67b7b98b4767af842e050009",
+        "_name": "gambling_coinflip_10m_roubles",
+        "prefab": "assets/content/items/barter/item_barter_walletwz/item_barter_walletwz.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 10 Million Roubles",
+        "shortName": "Coinflip",
+        "desc": "Wager your Roubles to double your money or lose it all!\n==============================\n0 Roubles - {0 Roubles}%\n20 Million Roubles - {20 Million Roubles}%"
+      },
+      "gambling_dollars_wallet": {
+        "_id": "67b7b98b4767af842e051000",
+        "_name": "gambling_dollars_wallet",
+        "prefab": "assets/content/items/barter/wallet/item_container_wallet_loui_peeton.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Dollars Wallet",
+        "shortName": "Mystery Wallet",
+        "desc": "Wager your Dollars to win more or lose it all!\n==============================\n50 Dollars - {50 Dollars}%\n100 Dollars - {100 Dollars}%\n250 Dollars - {250 Dollars}%\n500 Dollars - {500 Dollars}%\n1K Dollars - {1K Dollars}%\n2.5K Dollars - {2.5K Dollars}%\n5K Dollars - {5K Dollars}%\n10K Dollars - {10K Dollars}%"
+      },
+      "gambling_coinflip_50_dollars": {
+        "_id": "67b7b98b4767af842e051001",
+        "_name": "gambling_coinflip_50_dollars",
+        "prefab": "assets/content/items/barter/wallet/item_container_wallet_loui_peeton.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 50 Dollars",
+        "shortName": "Coinflip",
+        "desc": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - {0 Dollars}%\n100 Dollars - {100 Dollars}%"
+      },
+      "gambling_coinflip_100_dollars": {
+        "_id": "67b7b98b4767af842e051002",
+        "_name": "gambling_coinflip_100_dollars",
+        "prefab": "assets/content/items/barter/wallet/item_container_wallet_loui_peeton.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 100 Dollars",
+        "shortName": "Coinflip",
+        "desc": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - {0 Dollars}%\n200 Dollars - {200 Dollars}%"
+      },
+      "gambling_coinflip_250_dollars": {
+        "_id": "67b7b98b4767af842e051003",
+        "_name": "gambling_coinflip_250_dollars",
+        "prefab": "assets/content/items/barter/wallet/item_container_wallet_loui_peeton.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 250 Dollars",
+        "shortName": "Coinflip",
+        "desc": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - {0 Dollars}%\n500 Dollars - {500 Dollars}%"
+      },
+      "gambling_coinflip_500_dollars": {
+        "_id": "67b7b98b4767af842e051004",
+        "_name": "gambling_coinflip_500_dollars",
+        "prefab": "assets/content/items/barter/wallet/item_container_wallet_loui_peeton.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 500 Dollars",
+        "shortName": "Coinflip",
+        "desc": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - {0 Dollars}%\n1K Dollars - {1K Dollars}%"
+      },
+      "gambling_coinflip_1k_dollars": {
+        "_id": "67b7b98b4767af842e051005",
+        "_name": "gambling_coinflip_1k_dollars",
+        "prefab": "assets/content/items/barter/wallet/item_container_wallet_loui_peeton.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 1K Dollars",
+        "shortName": "Coinflip",
+        "desc": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - {0 Dollars}%\n2K Dollars - {2K Dollars}%"
+      },
+      "gambling_coinflip_2.5k_dollars": {
+        "_id": "67b7b98b4767af842e051006",
+        "_name": "gambling_coinflip_2.5k_dollars",
+        "prefab": "assets/content/items/barter/wallet/item_container_wallet_loui_peeton.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 2.5K Dollars",
+        "shortName": "Coinflip",
+        "desc": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - {0 Dollars}%\n5K Dollars - {5K Dollars}%"
+      },
+      "gambling_coinflip_5k_dollars": {
+        "_id": "67b7b98b4767af842e051007",
+        "_name": "gambling_coinflip_5k_dollars",
+        "prefab": "assets/content/items/barter/wallet/item_container_wallet_loui_peeton.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 2.5K Dollars",
+        "shortName": "Coinflip",
+        "desc": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - {0 Dollars}%\n10K Dollars - {10K Dollars}%"
+      },
+      "gambling_coinflip_10k_dollars": {
+        "_id": "67b7b98b4767af842e051008",
+        "_name": "gambling_coinflip_10k_dollars",
+        "prefab": "assets/content/items/barter/wallet/item_container_wallet_loui_peeton.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 10K Dollars",
+        "shortName": "Coinflip",
+        "desc": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - {0 Dollars}%\n20K Dollars - {20K Dollars}%"
+      },
+      "gambling_coinflip_50k_dollars": {
+        "_id": "67b7b98b4767af842e051009",
+        "_name": "gambling_coinflip_50k_dollars",
+        "prefab": "assets/content/items/barter/wallet/item_container_wallet_loui_peeton.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 50K Dollars",
+        "shortName": "Coinflip",
+        "desc": "Wager your Dollars to double your money or lose it all!\n==============================\n0 Dollars - {0 Dollars}%\n100K Dollars - {100K Dollars}%"
+      },
+      "gambling_euros_wallet": {
+        "_id": "67b7b98b4767af842e052000",
+        "_name": "gambling_euros_wallet",
+        "prefab": "assets/content/items/barter/wallet/item_wallet.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Euros Wallet",
+        "shortName": "Mystery Wallet",
+        "desc": "Wager your Euros to win more or lose it all!\n==============================\n50 Euros - {50 Euros}%\n100 Euros - {100 Euros}%\n250 Euros - {250 Euros}%\n500 Euros - {500 Euros}%\n1K Euros - {1K Euros}%\n2.5K Euros - {2.5K Euros}%\n5K Euros - {5K Euros}%\n10K Euros - {5K Euros}%"
+      },
+      "gambling_coinflip_50_euros": {
+        "_id": "67b7b98b4767af842e052001",
+        "_name": "gambling_coinflip_50_euros",
+        "prefab": "assets/content/items/barter/wallet/item_wallet.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 50 Euros",
+        "shortName": "Coinflip",
+        "desc": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - {0 Euros}%\n100 Euros - {100 Euros}%"
+      },
+      "gambling_coinflip_100_euros": {
+        "_id": "67b7b98b4767af842e052002",
+        "_name": "gambling_coinflip_100_euros",
+        "prefab": "assets/content/items/barter/wallet/item_wallet.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 100 Euros",
+        "shortName": "Coinflip",
+        "desc": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - {0 Euros}%\n200 Euros - {200 Euros}%"
+      },
+      "gambling_coinflip_250_euros": {
+        "_id": "67b7b98b4767af842e052003",
+        "_name": "gambling_coinflip_250_euros",
+        "prefab": "assets/content/items/barter/wallet/item_wallet.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 250 Euros",
+        "shortName": "Coinflip",
+        "desc": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - {0 Euros}%\n500 Euros - {500 Euros}%"
+      },
+      "gambling_coinflip_500_euros": {
+        "_id": "67b7b98b4767af842e052004",
+        "_name": "gambling_coinflip_500_euros",
+        "prefab": "assets/content/items/barter/wallet/item_wallet.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 500 Euros",
+        "shortName": "Coinflip",
+        "desc": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - {0 Euros}%\n1K Euros - {1K Euros}%"
+      },
+      "gambling_coinflip_1k_euros": {
+        "_id": "67b7b98b4767af842e052005",
+        "_name": "gambling_coinflip_1k_euros",
+        "prefab": "assets/content/items/barter/wallet/item_wallet.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 1K Euros",
+        "shortName": "Coinflip",
+        "desc": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - {0 Euros}%\n2K Euros - {2K Euros}%"
+      },
+      "gambling_coinflip_2.5k_euros": {
+        "_id": "67b7b98b4767af842e052006",
+        "_name": "gambling_coinflip_2.5k_euros",
+        "prefab": "assets/content/items/barter/wallet/item_wallet.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 2.5K Euros",
+        "shortName": "Coinflip",
+        "desc": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - {0 Euros}%\n5K Euros - {5K Euros}%"
+      },
+      "gambling_coinflip_5k_euros": {
+        "_id": "67b7b98b4767af842e052007",
+        "_name": "gambling_coinflip_5k_euros",
+        "prefab": "assets/content/items/barter/wallet/item_wallet.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 5K Euros",
+        "shortName": "Coinflip",
+        "desc": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - {0 Euros}%\n10K Euros - {10K Euros}%"
+      },
+      "gambling_coinflip_10k_euros": {
+        "_id": "67b7b98b4767af842e052008",
+        "_name": "gambling_coinflip_10k_euros",
+        "prefab": "assets/content/items/barter/wallet/item_wallet.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 10K Euros",
+        "shortName": "Coinflip",
+        "desc": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - {0 Euros}%\n20K Euros - {20K Euros}%"
+      },
+      "gambling_coinflip_50k_euros": {
+        "_id": "67b7b98b4767af842e052009",
+        "_name": "gambling_coinflip_50k_euros",
+        "prefab": "assets/content/items/barter/wallet/item_wallet.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip 50K Euros",
+        "shortName": "Coinflip",
+        "desc": "Wager your Euros to double your money or lose it all!\n==============================\n0 Euros - {0 Euros}%\n100K Euros - {100K Euros}%"
+      },
+      "gambling_ammo_12/70": {
+        "_id": "67b7b98b4767af842e052997",
+        "_name": "gambling_ammo_12/70",
+        "prefab": "assets/content/items/ammo/patrons/patron_12x70.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 12/70 Rounds",
+        "shortName": "12/70",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-15 rounds of chosen ammo. Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_20/70": {
+        "_id": "67b7b98b4767af842e052998",
+        "_name": "gambling_ammo_20/70",
+        "prefab": "assets/content/items/ammo/patrons/patron_20x70.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 20/70 Rounds",
+        "shortName": "20/70",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-15 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_7.62x25": {
+        "_id": "67b7b98b4767af842e052999",
+        "_name": "gambling_ammo_7.62x25",
+        "prefab": "assets/content/items/ammo/patrons/patron_762x25tt_pst_gzh.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 7.62x25 Rounds",
+        "shortName": "7.62x25",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_9x18": {
+        "_id": "67b7b98b4767af842e053000",
+        "_name": "gambling_ammo_9x18",
+        "prefab": "assets/content/items/ammo/patrons/patron_9x18pm_pbm.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 9x18 Rounds",
+        "shortName": "9x18",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_9x19": {
+        "_id": "67b7b98b4767af842e053001",
+        "_name": "gambling_ammo_9x19",
+        "prefab": "assets/content/items/ammo/patrons/patron_9x19_7n31.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 9x19 Rounds",
+        "shortName": "9x19",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_9x21": {
+        "_id": "67b7b98b4767af842e053002",
+        "_name": "gambling_ammo_9x21",
+        "prefab": "assets/content/items/ammo/patrons/patron_9x21_7n42.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 9x21 Rounds",
+        "shortName": "9x21",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_.45": {
+        "_id": "67b7b98b4767af842e053003",
+        "_name": "gambling_ammo_.45",
+        "prefab": "assets/content/items/ammo/patrons/patron_1143x23_acp_ap.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery .45 ACP Rounds",
+        "shortName": ".45",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_.50_Action": {
+        "_id": "67b7b98b4767af842e053004",
+        "_name": "gambling_ammo_.50_Action",
+        "prefab": "assets/content/items/ammo/patrons/patron_127x33_fmj.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery .50 Action Express Rounds",
+        "shortName": ".50 Action",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_4.6x30": {
+        "_id": "67b7b98b4767af842e053005",
+        "_name": "gambling_ammo_4.6x30",
+        "prefab": "assets/content/items/ammo/patrons/patron_46x30_ap_sx.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 4.6x30mm HK Rounds",
+        "shortName": "4.6x30",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_5.7x28": {
+        "_id": "67b7b98b4767af842e053006",
+        "_name": "gambling_ammo_5.7x28",
+        "prefab": "assets/content/items/ammo/patrons/patron_57x28_ss190.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 5.7x28mm FN Rounds",
+        "shortName": "5.7x28",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_9x39": {
+        "_id": "67b7b98b4767af842e053007",
+        "_name": "gambling_ammo_9x39",
+        "prefab": "assets/content/items/ammo/patrons/patron_9x39_pab9.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 9x39mm Rounds",
+        "shortName": "9x39",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_.366": {
+        "_id": "67b7b98b4767af842e053008",
+        "_name": "gambling_ammo_.366",
+        "prefab": "assets/content/items/ammo/patrons/patron_366_custom_ap.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery .366 TKM Rounds",
+        "shortName": ".366",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_5.45x39": {
+        "_id": "67b7b98b4767af842e053009",
+        "_name": "gambling_ammo_5.45x39",
+        "prefab": "assets/content/items/ammo/patrons/patron_545x39_bs.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 5.45x39mm Rounds",
+        "shortName": "5.45x39",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_5.56x45": {
+        "_id": "67b7b98b4767af842e05300a",
+        "_name": "gambling_ammo_5.56x45",
+        "prefab": "assets/content/items/ammo/patrons/patron_556x45_m995.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 5.56x45mm NATO Rounds",
+        "shortName": "5.56x45",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_.300": {
+        "_id": "67b7b98b4767af842e05300b",
+        "_name": "gambling_ammo_.300",
+        "prefab": "assets/content/items/ammo/patrons/patron_762x35_ap.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery .300 Blackout Rounds",
+        "shortName": ".300",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_7.62x39": {
+        "_id": "67b7b98b4767af842e05300c",
+        "_name": "gambling_ammo_7.62x39",
+        "prefab": "assets/content/items/ammo/patrons/patron_762x39_bp.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 7.62x39mm Rounds",
+        "shortName": "7.62x39",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_7.62x51": {
+        "_id": "67b7b98b4767af842e05300d",
+        "_name": "gambling_ammo_7.62x51",
+        "prefab": "assets/content/items/ammo/patrons/patron_762x51.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 7.62x51mm NATO Rounds",
+        "shortName": "7.62x51",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_7.62x54": {
+        "_id": "67b7b98b4767af842e05300e",
+        "_name": "gambling_ammo_7.62x54",
+        "prefab": "assets/content/items/ammo/patrons/patron_762x54r_7n14.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 7.62x54mmR Rounds",
+        "shortName": "7.62x54",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_12.7x55": {
+        "_id": "67b7b98b4767af842e05300f",
+        "_name": "gambling_ammo_12.7x55",
+        "prefab": "assets/content/items/ammo/patrons/patron_12,7x55_ps12b.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery 12.7x55mm Rounds",
+        "shortName": "12.7x55",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo.\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_ammo_.338": {
+        "_id": "67b7b98b4767af842e053010",
+        "_name": "gambling_ammo_.338",
+        "prefab": "assets/content/items/ammo/patrons/patron_86x70_lapua_magnum.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery .338 Lapua Magnum Rounds",
+        "shortName": ".338",
+        "desc": "A PMC can never have enough ammo! Gamble your roubles for a chance at better Ammunition! Randomly generates 5-60 rounds of chosen ammo. Ammo cam be generated from range: (5-60)\n==============================\nLoyalty Level 1 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 2 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 3 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%\n==============================\nLoyalty Level 4 Odds:\nCommon Rounds - {Common Rounds}%\nUncommon Rounds - {Uncommon Rounds}%\nRare Rounds - {Rare Rounds}%"
+      },
+      "gambling_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e054000",
+        "_name": "gambling_weapon_mystery_box",
+        "prefab": "assets/weapon_mystery_box.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Randomly generates a weapon from a pool of over 3500 possible weapon presets that also have their sights, foregrips, and flashlighs/lasers completely randomized each time to increase the amount of variety. Higher Gambler loyalty levels unlock more expensive and rarer weapons tiers to randomly generate.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\nMeme Weapon - {Meme Weapon}%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\nMeme Weapon - {Meme Weapon}%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\nMeme Weapon - {Meme Weapon}%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\nMeme Weapon - {Meme Weapon}%"
+      },
+      "gambling_scav_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e054001",
+        "_name": "gambling_scav_weapon_mystery_box",
+        "prefab": "assets/weapon_mystery_box_scav.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "Scav Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Contains over 600 war-torn, broken down, and slighly modular scav weaponry. Sights, foregrips, and flashlights/lasers are randomly generated on randomly selected weapon (if applicable) to add much more variaton.\n==============================\nScav Weapon - {Scav Weapon}%"
+      },
+      "gambling_early_game_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e054002",
+        "_name": "gambling_early_game_weapon_mystery_box",
+        "prefab": "assets/weapon_mystery_box_early_wipe.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "Early Game Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Contains over 700 slighly modded guns found during the early game of Tarkov. Sights, foregrips, and flashlights/lasers are randomly generated on randomly selected weapon (if applicable) to add much more variaton.\n==============================\nEarly Game Weapon - {Early Game Weapon}%"
+      },
+      "gambling_mid_game_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e054003",
+        "_name": "gambling_mid_game_weapon_mystery_box",
+        "prefab": "assets/weapon_mystery_box_mid_wipe.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "Mid Game Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Contains over 1000 moderately modded weapons that can be seen during the mid game of Tarkov. Sights, foregrips, and flashlights/lasers are randomly generated on randomly selected weapon to add much more variaton.\n==============================\nMid Game Weapon - {Mid Game Weapon}%"
+      },
+      "gambling_late_game_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e054004",
+        "_name": "gambling_late_game_weapon_mystery_box",
+        "prefab": "assets/weapon_mystery_box_late_wipe.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "Late Game Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Contains over 1000 heavily modded and rare weapons that can be widely seen during the late game of Tarkov. Sights, foregrips, and flashlights/lasers are randomly generated on randomly selected weapon to add much more variaton. \n==============================\nLate Game Weapon - {Late Game Weapon}%"
+      },
+      "gambling_premium_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e054005",
+        "_name": "gambling_premium_weapon_mystery_box",
+        "prefab": "assets/weapon_mystery_box_premium.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "Premium Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Contains over 2000 weapons that can be seen that are usually found during the mid to later stages of Tarkov.\n==============================\nLate Game Weapon - {Late Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%"
+      },
+      "gambling_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055000",
+        "_name": "gambling_loadout_mystery_box",
+        "prefab": "assets/gambler_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly geneates a mix of gear from a randomly chosen tier. Gear includes possibly scav gear all the way to extremely valuable and late game gear. Good Luck!\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+      },
+      "gambling_scav_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055001",
+        "_name": "gambling_scav_loadout_mystery_box",
+        "prefab": "assets/gambler_scav_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "Scav Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a mix of gear that a scav would wear.\n==============================\nScav Loadout - {Scav Loadout}%"
+      },
+      "gambling_early_game_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055002",
+        "_name": "gambling_early_game_loadout_mystery_box",
+        "prefab": "assets/gambler_early_game_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "Early Game Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a mix of gear found during the ealy game of Tarkov.\n==============================\nEarly Game Loadoutt - {Early Game Loadout}%"
+      },
+      "gambling_mid_game_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055003",
+        "_name": "gambling_mid_game_loadout_mystery_box",
+        "prefab": "assets/gambler_mid_game_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "Mid Game Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a mix of gear found during the mid game of Tarkov.\n==============================\nMid Game Loadout - {Mid Game Loadout}%"
+      },
+      "gambling_late_game_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055004",
+        "_name": "gambling_late_game_loadout_mystery_box",
+        "prefab": "assets/gambler_late_game_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "Late Game Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a mix of gear found during the late game of Tarkov.\n==============================\nLate Game Loadout - {Late Game Loadout}%"
+      },
+      "gambling_premium_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055005",
+        "_name": "gambling_premium_loadout_mystery_box",
+        "prefab": "assets/gambler_premium_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "Premium Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a mix of Mid & Late Game gear. Each piece of gear generated randomly pulls from mid game or late game pools. This heavily increases the amount of variety of generated items."
+      },
+      "gambling_pistol_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055600",
+        "_name": "gambling_pistol_loadout_mystery_box",
+        "prefab": "assets/gambler_pistol_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "Pistol Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a loadout with a guaranteed pistol.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+      },
+      "gambling_smg_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055601",
+        "_name": "gambling_smg_loadout_mystery_box",
+        "prefab": "assets/gambler_smg_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "SMG Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a loadout with a guaranteed SMG.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+      },
+      "gambling_shotgun_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055602",
+        "_name": "gambling_shotgun_loadout_mystery_box",
+        "prefab": "assets/gambler_shotgun_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "Shotgun Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a loadout with a guaranteed Shotgun.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+      },
+      "gambling_assault_rifle_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055603",
+        "_name": "gambling_assault_rifle_loadout_mystery_box",
+        "prefab": "assets/gambler_assault_rifle_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "Assault Rifle Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a loadout with a guaranteed assault rifle.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+      },
+      "gambling_sniper_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055604",
+        "_name": "gambling_sniper_loadout_mystery_box",
+        "prefab": "assets/gambler_sniper_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "Sniper Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a loadout with a guaranteed Sniper.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+      },
+      "gambling_dmr_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055605",
+        "_name": "gambling_dmr_loadout_mystery_box",
+        "prefab": "assets/gambler_dmr_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "DMR Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a loadout with a guaranteed Marksman Rifle.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+      },
+      "gambling_cursed_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055606",
+        "_name": "gambling_cursed_loadout_mystery_box",
+        "prefab": "assets/gambler_cursed_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "Cursed Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a loadout with a guaranteed Cursed weapon. Beware! This loadout is not for the faint of heart.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+      },
+      "gambling_lmg_loadout_mystery_box": {
+        "_id": "67b7b98b4767af842e055607",
+        "_name": "gambling_lmg_loadout_mystery_box",
+        "prefab": "assets/gambler_lmg_loadout.bundle",
+        "width": 5,
+        "height": 3,
+        "name": "LMG Loadout Mystery Box",
+        "shortName": "Loadout",
+        "desc": "This loadout randomly generates a loadout with a guaranteed LMG.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+      },
+      "gambling_keys_customs": {
+        "_id": "67b7b98b4767af842e056000",
+        "_name": "gambling_keys_customs",
+        "prefab": "assets/content/items/spec/keys/item_key_3.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Customs Key",
+        "shortName": "Key",
+        "desc": "Test Desc"
+      },
+      "gambling_keys_shoreline": {
+        "_id": "67b7b98b4767af842e056001",
+        "_name": "gambling_keys_shoreline",
+        "prefab": "assets/content/items/spec/keys/item_key_3_red.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Shoreline Key",
+        "shortName": "Key",
+        "desc": "Test Desc"
+      },
+      "gambling_keys_reserve": {
+        "_id": "67b7b98b4767af842e056002",
+        "_name": "gambling_keys_reserve",
+        "prefab": "assets/content/items/spec/keys/item_key_7.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Reserve Key",
+        "shortName": "Key",
+        "desc": "Test Desc"
+      },
+      "gambling_keys_interchange": {
+        "_id": "67b7b98b4767af842e056003",
+        "_name": "gambling_keys_interchange",
+        "prefab": "assets/content/items/spec/keys/item_key_7.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Interchange Key",
+        "shortName": "Key",
+        "desc": "Test Desc"
+      },
+      "gambling_keys_streets": {
+        "_id": "67b7b98b4767af842e056004",
+        "_name": "gambling_keys_streets",
+        "prefab": "assets/content/items/spec/keys/item_key_8.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Streets Of Tarkov Key",
+        "shortName": "Key",
+        "desc": "Test Desc"
+      },
+      "gambling_keys_Lighthouse": {
+        "_id": "67b7b98b4767af842e056005",
+        "_name": "gambling_keys_Lighthouse",
+        "prefab": "assets/content/items/spec/keys/item_key_2.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Lighthouse Key",
+        "shortName": "Key",
+        "desc": "Test Desc"
+      },
+      "gambling_facecover_mystery_box": {
+        "_id": "67b7b98b4767af842e057000",
+        "_name": "gambling_facecover_mystery_box",
+        "prefab": "assets/content/items/equipment/facecover_smoke/item_equipment_head_smoke.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Facecover",
+        "shortName": "Facecover",
+        "desc": "Gamble your roubles for your next facecover.\n==============================\nLoyalty Level 1 Odds:\nScav Facecover - {Scav Facecover}%\nEarly Game Facecover - {Early Game Facecover}%\nMid Game Facecover - {Mid Game Facecover}%\nLate Game Facecover - {Late Game Facecover}%\n==============================\nLoyalty Level 2 Odds:\nScav Facecover - {Scav Facecover}%\nEarly Game Facecover - {Early Game Facecover}%\nMid Game Facecover - {Mid Game Facecover}%\nLate Game Facecover - {Late Game Facecover}%\n==============================\nLoyalty Level 3 Odds:\nScav Facecover - {Scav Facecover}%\nEarly Game Facecover - {Early Game Facecover}%\nMid Game Facecover - {Mid Game Facecover}%\nLate Game Facecover - {Late Game Facecover}%\n==============================\nLoyalty Level 4 Odds:\nScav Facecover - {Scav Facecover}%\nEarly Game Facecover - {Early Game Facecover}%\nMid Game Facecover - {Mid Game Facecover}%\nLate Game Facecover - {Late Game Facecover}%"
+      },
+      "gambling_scav_facecover_mystery_box": {
+        "_id": "67b7b98b4767af842e057001",
+        "_name": "gambling_scav_facecover_mystery_box",
+        "prefab": "assets/content/items/equipment/facecover_redflame/item_equipment_facecover_redflame.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Scav Facecover",
+        "shortName": "Facecover",
+        "desc": "Randomly generates a facecover that a scav would wear.\n==============================\nScav Facecover - {Scav Facecover}%"
+      },
+      "gambling_early_game_facecover_mystery_box": {
+        "_id": "67b7b98b4767af842e057002",
+        "_name": "gambling_early_game_facecover_mystery_box",
+        "prefab": "assets/content/items/equipment/facecover_balaclava/item_equipment_facecover_balaclava.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Early Game Facecover",
+        "shortName": "Facecover",
+        "desc": "Randomly generates a facecover found during the early game of Tarkov.\n==============================\nEarly Game Facecover - {Early Game Facecover}%"
+      },
+      "gambling_mid_game_facecover_mystery_box": {
+        "_id": "67b7b98b4767af842e057003",
+        "_name": "gambling_mid_game_facecover_mystery_box",
+        "prefab": "assets/content/items/equipment/facecover_shemagh/item_equipment_facecover_shemagh.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Mid Game Facecover",
+        "shortName": "Facecover",
+        "desc": "Randomly generates a facecover found during the mid game of Tarkov.\n==============================\nMid Game Facecover - {Mid Game Facecover}%"
+      },
+      "gambling_late_game_facecover_mystery_box": {
+        "_id": "67b7b98b4767af842e057004",
+        "_name": "gambling_late_game_facecover_mystery_box",
+        "prefab": "assets/content/items/equipment/facecover_boss_zryachi_closed/facecover_boss_zryachi_closed.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Late Game Facecover",
+        "shortName": "Facecover",
+        "desc": "Randomly generates a facecover found during the late game of Tarkov.\n==============================\nLate Game Facecover - {Late Game Facecover}%"
+      },
+      "gambling_headcover_mystery_box": {
+        "_id": "67b7b98b4767af842e058000",
+        "_name": "gambling_headcover_mystery_box",
+        "prefab": "assets/content/items/equipment/head_kotton/item_equipment_head_kotton.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Headcover",
+        "shortName": "Headcover",
+        "desc": "Gamble your roubles for your next headcover.\n==============================\nLoyalty Level 1 Odds:\nScav Headcover - {Scav Headcover}%\nEarly Game Headcover - {Early Game Headcover}%\nMid Game Headcover - {Mid Game Headcover}%\nLate Game Headcover - {Late Game Headcover}%\n==============================\nLoyalty Level 2 Odds:\nScav Headcover - {Scav Headcover}%\nEarly Game Headcover - {Early Game Headcover}%\nMid Game Headcover - {Mid Game Headcover}%\nLate Game Headcover - {Late Game Headcover}%\n==============================\nLoyalty Level 3 Odds:\nScav Headcover - {Scav Headcover}%\nEarly Game Headcover - {Early Game Headcover}%\nMid Game Headcover - {Mid Game Headcover}%\nLate Game Headcover - {Late Game Headcover}%\n==============================\nLoyalty Level 4 Odds:\nScav Headcover - {Scav Headcover}%\nEarly Game Headcover - {Early Game Headcover}%\nMid Game Headcover - {Mid Game Headcover}%\nLate Game Headcover - {Late Game Headcover}%"
+      },
+      "gambling_scav_headcover_mystery_box": {
+        "_id": "67b7b98b4767af842e058001",
+        "_name": "gambling_scav_headcover_mystery_box",
+        "prefab": "assets/content/items/equipment/head_military/item_equipment_head_military.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Scav Headcover",
+        "shortName": "Headcover",
+        "desc": "Randomly generates a headcover that a scav would wear.\n==============================\nScav Headcover - {Scav Headcover}%"
+      },
+      "gambling_early_game_headcover_mystery_box": {
+        "_id": "67b7b98b4767af842e058002",
+        "_name": "gambling_early_game_headcover_mystery_box",
+        "prefab": "assets/content/items/equipment/head_knitcap/item_equipment_head_knitcap.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Early Game Headcover",
+        "shortName": "Headcover",
+        "desc": "Randomly generates a headcover found during the early game of Tarkov.\n==============================\nEarly Game Headcover - {Early Game Headcover}%"
+      },
+      "gambling_mid_game_headcover_mystery_box": {
+        "_id": "67b7b98b4767af842e058003",
+        "_name": "gambling_mid_game_headcover_mystery_box",
+        "prefab": "assets/content/items/equipment/head_bomber/item_equipment_head_bomber.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Mid Game Headcover",
+        "shortName": "Headcover",
+        "desc": "Randomly generates a headcover found during the mid game of Tarkov.\n==============================\nMid Game Headcover - {Mid Game Headcover}%"
+      },
+      "gambling_late_game_headcover_mystery_box": {
+        "_id": "67b7b98b4767af842e058004",
+        "_name": "gambling_late_game_headcover_mystery_box",
+        "prefab": "assets/content/items/equipment/head_boss_zryachi_balaclava_open/item_equipment_head_boss_zryachi_balaclava_open_halloween.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Late Game Headcover",
+        "shortName": "Headcover",
+        "desc": "Randomly generates a headcover found during the late game of Tarkov.\n==============================\nLate Game Headcover - {Late Game Headcover}%"
+      },
+      "gambling_headset_mystery_box": {
+        "_id": "67b7b98b4767af842e059000",
+        "_name": "gambling_headset_mystery_box",
+        "prefab": "assets/content/items/equipment/headset_comtac_6/item_equipment_headset_comtac_6.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "Headset Mystery Box",
+        "shortName": "Headset",
+        "desc": "Gamble your roubles for your next headset.\n==============================\nLoyalty Level 1 Odds:\nScav Headset - {Scav Headset}%\nEarly Game Headset - {Early Game Headset}%\nMid Game Headset - {Mid Game Headset}%\nLate Game Headset - {Late Game Headset}%\n==============================\nLoyalty Level 2 Odds:\nScav Headset - {Scav Headset}%\nEarly Game Headset - {Early Game Headset}%\nMid Game Headset - {Mid Game Headset}%\nLate Game Headset - {Late Game Headset}%\n==============================\nLoyalty Level 3 Odds:\nScav Headset - {Scav Headset}%\nEarly Game Headset - {Early Game Headset}%\nMid Game Headset - {Mid Game Headset}%\nLate Game Headset - {Late Game Headset}%\n==============================\nLoyalty Level 4 Odds:\nScav Headset - {Scav Headset}%\nEarly Game Headset - {Early Game Headset}%\nMid Game Headset - {Mid Game Headset}%\nLate Game Headset - {Late Game Headset}%"
+      },
+      "gambling_scav_headset_mystery_box": {
+        "_id": "67b7b98b4767af842e059001",
+        "_name": "gambling_scav_headset_mystery_box",
+        "prefab": "assets/content/items/equipment/headset_gsh01/item_equipment_headset_gsh01.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "Scav Headset Mystery Box",
+        "shortName": "Headset",
+        "desc": "Randomly generates a headset that a scav would wear.\n==============================\nScav Headset - {Scav Headset}%"
+      },
+      "gambling_early_game_headset_mystery_box": {
+        "_id": "67b7b98b4767af842e059002",
+        "_name": "gambling_early_game_headset_mystery_box",
+        "prefab": "assets/content/items/equipment/headset_m32/item_equipment_headset_m32.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "Early Game Headset Mystery Box",
+        "shortName": "Headset",
+        "desc": "Randomly generates a headset found during the early game of Tarkov.\n==============================\nEarly Game Headset - {Early Game Headset}%"
+      },
+      "gambling_mid_game_headset_mystery_box": {
+        "_id": "67b7b98b4767af842e059003",
+        "_name": "gambling_mid_game_headset_mystery_box",
+        "prefab": "assets/content/items/equipment/headset_comtacii/item_equipment_headset_comtacii.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "Mid Game Headset Mystery Box",
+        "shortName": "Headset",
+        "desc": "Randomly generates a headset found during the mid game of Tarkov.\n==============================\nMid Game Headset - {Mid Game Headset}%"
+      },
+      "gambling_late_game_headset_mystery_box": {
+        "_id": "67b7b98b4767af842e059004",
+        "_name": "gambling_late_game_headset_mystery_box",
+        "prefab": "assets/content/items/equipment/headset_comtaciv/item_equipment_headset_comtaciv.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "Late Game Headset Mystery Box",
+        "shortName": "Headset",
+        "desc": "Randomly generates a headset found during the late game of Tarkov.\n==============================\nLate Game Headset - {Late Game Headset}%"
+      },
+      "gambling_helmet_mystery_box": {
+        "_id": "67b7b98b4767af842e05a000",
+        "_name": "gambling_helmet_mystery_box",
+        "prefab": "assets/content/items/equipment/helmet_altyn/item_equipment_helmet_altyn.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "Helmet Mystery Box",
+        "shortName": "Helmet",
+        "desc": "Contains a wide range of late game helmets including class 4 and 5 helmets with possibility of nvgs.\n==============================\nLoyalty Level 1 Odds:\nScav Helmet - {Scav Helmet}%\nEarly Game Helmet - {Early Game Helmet}%\nMid Game Helmet - {Mid Game Helmet}%\nLate Game Helmet - {Late Game Helmet}%\n==============================\nLoyalty Level 2 Odds:\nScav Helmet - {Scav Helmet}%\nEarly Game Helmet - {Early Game Helmet}%\nMid Game Helmet - {Mid Game Helmet}%\nLate Game Helmet - {Late Game Helmet}%\n==============================\nLoyalty Level 3 Odds:\nScav Helmet - {Scav Helmet}%\nEarly Game Helmet - {Early Game Helmet}%\nMid Game Helmet - {Mid Game Helmet}%\nLate Game Helmet - {Late Game Helmet}%\n==============================\nLoyalty Level 4 Odds:\nScav Helmet - {Scav Helmet}%\nEarly Game Helmet - {Early Game Helmet}%\nMid Game Helmet - {Mid Game Helmet}%\nLate Game Helmet - {Late Game Helmet}%"
+      },
+      "gambling_scav_helmet_mystery_box": {
+        "_id": "67b7b98b4767af842e05a001",
+        "_name": "gambling_scav_helmet_mystery_box",
+        "prefab": "assets/content/items/equipment/helmet_k1c/item_equipment_helmet_k1c.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "Scav Helmet Mystery Box",
+        "shortName": "Helmet",
+        "desc": "Randomly generates a helmet that a scav would wear.\n==============================\nScav Helmet - {Scav Helmet}%"
+      },
+      "gambling_early_game_helmet_mystery_box": {
+        "_id": "67b7b98b4767af842e05a002",
+        "_name": "gambling_early_game_helmet_mystery_box",
+        "prefab": "assets/content/items/equipment/helmet_6b47/item_equipment_helmet_6b47.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "Early Game Helmet Mystery Box",
+        "shortName": "Helmet",
+        "desc": "Randomly generates a helmet found during the early game of Tarkov.\n==============================\nEarly Game Helmet - {Early Game Helmet}%"
+      },
+      "gambling_mid_game_helmet_mystery_box": {
+        "_id": "67b7b98b4767af842e05a003",
+        "_name": "gambling_mid_game_helmet_mystery_box",
+        "prefab": "assets/content/items/equipment/helmet_achhc/item_equipment_helmet_achhc_green.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "Mid Game Helmet Mystery Box",
+        "shortName": "Helmet",
+        "desc": "Randomly generates a helmet found during the mid game of Tarkov.\n==============================\nMid Game Helmet - {Mid Game Helmet}%"
+      },
+      "gambling_late_game_helmet_mystery_box": {
+        "_id": "67b7b98b4767af842e05a004",
+        "_name": "gambling_late_game_helmet_mystery_box",
+        "prefab": "assets/content/items/equipment/helmet_ulach/item_equipment_helmet_ulach_black.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "Late Game Helmet Mystery Box",
+        "shortName": "Helmet",
+        "desc": "Randomly generates a helmet found during the late game of Tarkov.\n==============================\nLate Game Helmet - {Late Game Helmet}%"
+      },
+      "gambling_armor_mystery_box": {
+        "_id": "67b7b98b4767af842e05b000",
+        "_name": "gambling_armor_mystery_box",
+        "prefab": "assets/content/items/equipment/armor_zhuk6a/item_equipment_armor_zhuk6a.bundle",
+        "width": 3,
+        "height": 3,
+        "name": "Armor Mystery Box",
+        "shortName": "Armor",
+        "desc": "Gamble your roubles for your next armor.\n==============================\nLoyalty Level 1 Odds:\nScav Armor - {Scav Armor}%\nEarly Game Armor - {Early Game Armor}%\nMid Game Armor - {Mid Game Armor}%\nLate Game Armor - {Late Game Armor}%\n==============================\nLoyalty Level 2 Odds:\nScav Armor - {Scav Armor}%\nEarly Game Armor - {Early Game Armor}%\nMid Game Armor - {Mid Game Armor}%\nLate Game Armor - {Late Game Armor}%\n==============================\nLoyalty Level 3 Odds:\nScav Armor - {Scav Armor}%\nEarly Game Armor - {Early Game Armor}%\nMid Game Armor - {Mid Game Armor}%\nLate Game Armor - {Late Game Armor}%\n==============================\nLoyalty Level 4 Odds:\nScav Armor - {Scav Armor}%\nEarly Game Armor - {Early Game Armor}%\nMid Game Armor - {Mid Game Armor}%\nLate Game Armor - {Late Game Armor}%"
+      },
+      "gambling_scav_armor_mystery_box": {
+        "_id": "67b7b98b4767af842e05b001",
+        "_name": "gambling_scav_armor_mystery_box",
+        "prefab": "assets/content/items/equipment/armor_6b2/item_equipment_armor_6b2.bundle",
+        "width": 3,
+        "height": 3,
+        "name": "Scav Armor Mystery Box",
+        "shortName": "Armor",
+        "desc": "Randomly generates an armor that a scav would wear.\n==============================\nScav Armor - {Scav Armor}%"
+      },
+      "gambling_early_game_armor_mystery_box": {
+        "_id": "67b7b98b4767af842e05b002",
+        "_name": "gambling_early_game_armor_mystery_box",
+        "prefab": "assets/content/items/equipment/armor_paca/item_equipment_armor_paca.bundle",
+        "width": 3,
+        "height": 3,
+        "name": "Early Game Armor Mystery Box",
+        "shortName": "Armor",
+        "desc": "Randomly generates an armor found during the early game of Tarkov.\n==============================\nEarly Game Armor - {Early Game Armor}%"
+      },
+      "gambling_mid_game_armor_mystery_box": {
+        "_id": "67b7b98b4767af842e05b003",
+        "_name": "gambling_mid_game_armor_mystery_box",
+        "prefab": "assets/content/items/equipment/armor_trooper/item_equipment_armor_trooper.bundle",
+        "width": 3,
+        "height": 3,
+        "name": "Mid Game Armor Mystery Box",
+        "shortName": "Armor",
+        "desc": "Randomly generates an armor found during the mid game of Tarkov.\n==============================\nMid Game Armor - {Mid Game Armor}%"
+      },
+      "gambling_late_game_armor_mystery_box": {
+        "_id": "67b7b98b4767af842e05b004",
+        "_name": "gambling_late_game_armor_mystery_box",
+        "prefab": "assets/content/items/equipment/armor_slick/ar_slick.bundle",
+        "width": 3,
+        "height": 3,
+        "name": "Late Game Armor Mystery Box",
+        "shortName": "Armor",
+        "desc": "Randomly generates an armor found during the late game of Tarkov.\n==============================\nLate Game Armor - {Late Game Armor}%"
+      },
+      "gambling_premium_armor_mystery_box": {
+        "_id": "67b7b98b4767af842e05b005",
+        "_name": "gambling_premium_armor_mystery_box",
+        "prefab": "assets/content/items/equipment/armor_gjel/item_equipment_armor_gjel.bundle",
+        "width": 3,
+        "height": 3,
+        "name": "Premium Armor Mystery Box",
+        "shortName": "Armor",
+        "desc": "Randomly generates a random mix of mid game and late game armors.\n==============================\nMid Game Armor  - {Mid Game Armor}%\nLate Game Armor - {Late Game Armor}%"
+      },
+      "gambling_coinflip_bitcoin": {
+        "_id": "67b7b98b4767af842e05c000",
+        "_name": "gambling_coinflip_bitcoin",
+        "prefab": "assets/content/items/barter/item_barter_valuable_bitcoin/item_barter_valuable_bitcoin.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip Bitcoin",
+        "shortName": "Coinflip",
+        "desc": "Wager your bitcoin to double it or lose it!\n==============================\n2 Bitcoins - {2 Bitcoins}%\nNothing - {Nothing}%"
+      },
+      "gambling_coinflip_gpcoin": {
+        "_id": "67b7b98b4767af842e05c001",
+        "_name": "gambling_coinflip_gpcoin",
+        "prefab": "assets/content/items/barter/item_barter_valuable_gp/item_barter_valuable_gp.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Coinflip GP Coin",
+        "shortName": "Coinflip",
+        "desc": "Wager your GP Coins to double them or lose them all!\n==============================\n20 GP Coins - {20 GP Coins}%\nNothing - {Nothing}%"
+      },
+      "gambling_injectors": {
+        "_id": "67b7b98b4767af842e05c002",
+        "_name": "gambling_injectors",
+        "prefab": "assets/content/items/barter/item_container_injectorcase/item_container_injectorcase.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Injector",
+        "shortName": "Injector",
+        "desc": "Looking for your next pick me up? We have all the drugs you could ask for!\n==============================\nLoyalty Level 1 Odds:\nCommon Injectors - {Common Injectors}%\nUncommon Injectors - {Uncommon Injectors}%\nRare Injectors - {Rare Injectors}%\nExtremely Rare Injectors - {Extremely Rare Injectors}%\n==============================\nLoyalty Level 2 Odds:\nCommon Injectors - {Common Injectors}%\nUncommon Injectors - {Uncommon Injectors}%\nRare Injectors - {Rare Injectors}%\nExtremely Rare Injectors - {Extremely Rare Injectors}%\n==============================\nLoyalty Level 3 Odds:\nCommon Injectors - {Common Injectors}%\nUncommon Injectors - {Uncommon Injectors}%\nRare Injectors - {Rare Injectors}%\nExtremely Rare Injectors - {Extremely Rare Injectors}%\n==============================\nLoyalty Level 4 Odds:\nCommon Injectors - {Common Injectors}%\nUncommon Injectors - {Uncommon Injectors}%\nRare Injectors - {Rare Injectors}%\nExtremely Rare Injectors - {Extremely Rare Injectors}%"
+      },
+      "gambling_keycards": {
+        "_id": "67b7b98b4767af842e05c003",
+        "_name": "gambling_keycards",
+        "prefab": "assets/content/items/spec/item_keycard_lab/item_keycard_lab_white.bundle",
+        "width": 1,
+        "height": 1,
+        "name": "Mystery Keycard",
+        "shortName": "Keycard",
+        "desc": "So you want to get into labs? Well your in luck! I have a few gambles I can offer you for the right price. Maybe you get the card you've been dreaming of or maybe you don't!\n==============================\nLabs Access Keycard - {Labs Access Keycard}%\n21WS Keycard - {21WS Keycard}%\n11SR Keycard - {11SR Keycard}%\nBlue Marking Keycard - {Blue Marking Keycard}%\nLabs Residential Unit Keycard - {Labs Residential Unit Keycard}%\nLabs Yellow Keycard - {Labs Yellow Keycard}%\nLabrys Access Keycard - {Labrys Access Keycard}%\nLabs Violet Keycard - {Labs Violet Keycard}%\nLabs Blue Keycard - {Labs Blue Keycard}%\nLabs Black Keycard - {Labs Black Keycard}%\nLabs Green Keycard - {Labs Green Keycard}%\nLabs Red Keycard - {Labs Red Keycard}%\nTerragroup Storage Keycard - {Terragroup Storage Keycard}%"
+      },
+      "gambling_vest_mystery_box": {
+        "_id": "67b7b98b4767af842e05d000",
+        "_name": "gambling_vest_mystery_box",
+        "prefab": "assets/content/items/equipment/rig_azimut/item_equipment_rig_azimut_black.bundle",
+        "width": 4,
+        "height": 3,
+        "name": "Vest Mystery Box",
+        "shortName": "Vest",
+        "desc": "Gamble your roubles for your next vest.\n==============================\nLoyalty Level 1 Odds:\nScav Vest - {Scav Vest}%\nEarly Game Vest - {Early Game Vest}%\nMid Game Vest - {Mid Game Vest}%\nLate Game Vest - {Late Game Vest}%\n==============================\nLoyalty Level 2 Odds:\nScav Vest - {Scav Vest}%\nEarly Game Vest - {Early Game Vest}%\nMid Game Vest - {Mid Game Vest}%\nLate Game Vest - {Late Game Vest}%\n==============================\nLoyalty Level 3 Odds:\nScav Vest - {Scav Vest}%\nEarly Game Vest - {Early Game Vest}%\nMid Game Vest - {Mid Game Vest}%\nLate Game Vest - {Late Game Vest}%\n==============================\nLoyalty Level 4 Odds:\nScav Vest - {Scav Vest}%\nEarly Game Vest - {Early Game Vest}%\nMid Game Vest - {Mid Game Vest}%\nLate Game Vest - {Late Game Vest}%"
+      },
+      "gambling_scav_vest_mystery_box": {
+        "_id": "67b7b98b4767af842e05d001",
+        "_name": "gambling_scav_vest_mystery_box",
+        "prefab": "assets/content/items/equipment/rig_vestwild/item_equipment_rig_vestwild.bundle",
+        "width": 2,
+        "height": 3,
+        "name": "Scav Vest Mystery Box",
+        "shortName": "Vest",
+        "desc": "Randomly generates a vest that a scav would wear.\n==============================\nScav Vest - {Scav Vest}%"
+      },
+      "gambling_early_game_vest_mystery_box": {
+        "_id": "67b7b98b4767af842e05d002",
+        "_name": "gambling_early_game_vest_mystery_box",
+        "prefab": "assets/content/items/equipment/rig_triton/item_equipment_rig_triton.bundle",
+        "width": 4,
+        "height": 3,
+        "name": "Early Game Vest Mystery Box",
+        "shortName": "Vest",
+        "desc": "Randomly generates a vest found during the early game of Tarkov.\n==============================\nEarly Game Vest - {Early Game Vest}%"
+      },
+      "gambling_mid_game_vest_mystery_box": {
+        "_id": "67b7b98b4767af842e05d003",
+        "_name": "gambling_mid_game_vest_mystery_box",
+        "prefab": "assets/content/items/equipment/rig_blackrock/item_equipment_rig_blackrock.bundle",
+        "width": 3,
+        "height": 4,
+        "name": "Mid Game Vest Mystery Box",
+        "shortName": "Vest",
+        "desc": "Randomly generates a vest found during the mid game of Tarkov.\n==============================\nMid Game Vest - {Mid Game Vest}%"
+      },
+      "gambling_late_game_vest_mystery_box": {
+        "_id": "67b7b98b4767af842e05d004",
+        "_name": "gambling_late_game_vest_mystery_box",
+        "prefab": "assets/content/items/equipment/rig_alpha/item_equipment_rig_alpha.bundle",
+        "width": 4,
+        "height": 4,
+        "name": "Late Game Vest Mystery Box",
+        "shortName": "Vest",
+        "desc": "Randomly generates a vest found during the late game of Tarkov.\n==============================\nLate Game Vest - {Late Game Vest}%"
+      },
+      "gambling_premium_vest_mystery_box": {
+        "_id": "67b7b98b4767af842e05d005",
+        "_name": "gambling_premium_vest_mystery_box",
+        "prefab": "assets/content/items/equipment/rig_bearing/item_equipment_rig_bearing.bundle",
+        "width": 3,
+        "height": 3,
+        "name": "Premium Vest Mystery Box",
+        "shortName": "Vest",
+        "desc": "Randomly generates a random mix of mid game and late game vests.\n==============================\nMid Game Vest  - {Mid Game Vest}%\nLate Game Vest - {Late Game Vest}%"
+      },
+      "gambling_backpack_mystery_box": {
+        "_id": "67b7b98b4767af842e05e000",
+        "_name": "gambling_backpack_mystery_box",
+        "prefab": "assets/content/items/equipment/backpack_betav2/item_equipment_backpack_betav2.bundle",
+        "width": 5,
+        "height": 5,
+        "name": "Backpack Mystery Bag",
+        "shortName": "Bag",
+        "desc": "Gamble your roubles for your next backpack.\n==============================\nLoyalty Level 1 Odds:\nScav Backpack - {Scav Backpack}%\nEarly Game Backpack - {Early Game Backpack}%\nMid Game Backpack - {Mid Game Backpack}%\nLate Game Backpack - {Late Game Backpack}%\n==============================\nLoyalty Level 2 Odds:\nScav Backpack - {Scav Backpack}%\nEarly Game Backpack - {Early Game Backpack}%\nMid Game Backpack - {Mid Game Backpack}%\nLate Game Backpack - {Late Game Backpack}%\n==============================\nLoyalty Level 3 Odds:\nScav Backpack - {Scav Backpack}%\nEarly Game Backpack - {Early Game Backpack}%\nMid Game Backpack - {Mid Game Backpack}%\nLate Game Backpack - {Late Game Backpack}%\n==============================\nLoyalty Level 4 Odds:\nScav Backpack - {Scav Backpack}%\nEarly Game Backpack - {Early Game Backpack}%\nMid Game Backpack - {Mid Game Backpack}%\nLate Game Backpack - {Late Game Backpack}%"
+      },
+      "gambling_scav_backpack_mystery_box": {
+        "_id": "67b7b98b4767af842e05e001",
+        "_name": "gambling_scav_backpack_mystery_box",
+        "prefab": "assets/content/items/equipment/backpack_baselardwild/item_equipment_backpack_baselardwild.bundle",
+        "width": 4,
+        "height": 5,
+        "name": "Scav Backpack Mystery Bag",
+        "shortName": "Bag",
+        "desc": "Randomly generates a backpack that a scav would wear.\n==============================\nScav Backpack - {Scav Backpack}%"
+      },
+      "gambling_early_game_backpack_mystery_box": {
+        "_id": "67b7b98b4767af842e05e002",
+        "_name": "gambling_early_game_backpack_mystery_box",
+        "prefab": "assets/content/items/equipment/backpack_wartech/item_equipment_backpack_wartech.bundle",
+        "width": 4,
+        "height": 5,
+        "name": "Early Game Backpack Mystery Bag",
+        "shortName": "Bag",
+        "desc": "Randomly generates a backpack found during the early game of Tarkov.\n==============================\nEarly Game Backpack - {Early Game Backpack}%"
+      },
+      "gambling_mid_game_backpack_mystery_box": {
+        "_id": "67b7b98b4767af842e05e003",
+        "_name": "gambling_mid_game_backpack_mystery_box",
+        "prefab": "assets/content/items/equipment/backpack_gr99t20/item_equipment_backpack_gr99t20_olive.bundle",
+        "width": 5,
+        "height": 5,
+        "name": "Mid Game Backpack Mystery Bag",
+        "shortName": "Bag",
+        "desc": "Randomly generates a backpack found during the mid game of Tarkov.\n==============================\nMid Game Backpack - {Mid Game Backpack}%"
+      },
+      "gambling_late_game_backpack_mystery_box": {
+        "_id": "67b7b98b4767af842e05e004",
+        "_name": "gambling_late_game_backpack_mystery_box",
+        "prefab": "assets/content/items/equipment/backpack_gr99t30/item_equipment_backpack_gr99t30_black.bundle",
+        "width": 5,
+        "height": 5,
+        "name": "Late Game Backpack Mystery Bag",
+        "shortName": "Bag",
+        "desc": "Randomly generates a backpack found during the late game of Tarkov.\n==============================\nLate Game Backpack - {Late Game Backpack}%"
+      },
+      "gambling_premium_backpack_mystery_box": {
+        "_id": "67b7b98b4767af842e05e005",
+        "_name": "gambling_premium_backpack_mystery_box",
+        "prefab": "assets/content/items/equipment/backpack_mech/item_equipment_backpack_mech.bundle",
+        "width": 5,
+        "height": 5,
+        "name": "Premium Backpack Mystery Bag",
+        "shortName": "Bag",
+        "desc": "Randomly generates a random mix of mid game and late game backpacks.\n==============================\nMid Game Backpack  - {Mid Game Backpack}%\nLate Game Backpack - {Late Game Backpack}%"
+      },
+      "gambling_streamer_mystery_box": {
+        "_id": "67b7b98b4767af842e05f000",
+        "_name": "gambling_streamer_mystery_box",
+        "prefab": "assets/content/location_objects/lootable/prefab/rand_loot_container_twitch_event.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "Streamer Item Mystery Box",
+        "shortName": "Streamer",
+        "desc": "Test Desc"
+      },
+      "gambling_medical_mystery_box": {
+        "_id": "67b7b98b4767af842e05f001",
+        "_name": "gambling_medical_mystery_box",
+        "prefab": "assets/content/items/containers/item_container_meds/item_container_meds.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "Medical Mystery Box",
+        "shortName": "Meds",
+        "desc": "Test Desc"
+      },
+      "gambling_50/50_mystery_box": {
+        "_id": "67b7b98b4767af842e05f002",
+        "_name": "gambling_50/50_mystery_box",
+        "prefab": "assets/content/items/containers/item_container_money/item_container_money.bundle",
+        "width": 2,
+        "height": 2,
+        "name": "50/50 Money Case",
+        "shortName": "Coinflip",
+        "desc": "The true all in or nothing. This case was taken from Reshala's stash and has a 50% chance to double your money!. This could be your chance to win it all! `Scared money don't make money.` -YG \n==============================\n50 Million Roubles - {50 Million Roubles}%\nDelicious Can of Beef Stew - {Delicious Can Of Beef Stew}%"
+      }
+    }
+}

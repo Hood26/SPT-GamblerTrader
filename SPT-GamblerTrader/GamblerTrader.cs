@@ -1,0 +1,302 @@
+﻿using System.Reflection;
+using SPTarkov.DI.Annotations;
+using SPTarkov.Server.Core.Controllers;
+using SPTarkov.Server.Core.DI;
+using SPTarkov.Server.Core.Models.Common;
+using SPTarkov.Server.Core.Models.Eft.Common;
+using SPTarkov.Server.Core.Models.Eft.Inventory;
+using SPTarkov.Server.Core.Models.Eft.ItemEvent;
+using SPTarkov.Server.Core.Utils;
+using SPTarkov.Server.Core.Routers;
+using SPTarkov.Server.Core.Utils.Cloners;
+using SPTarkov.Server.Core.Models.Spt.Config;
+using SPTarkov.Server.Core.Models.Eft.Common.Tables;
+using Path = System.IO.Path;
+using SPTarkov.Server.Core.Helpers.Traders;
+using SPTarkov.Reflection.Patching;
+using SPTarkov.Common.Models.Logging;
+using SPTarkov.Server.Core.Helpers.Server;
+using SPTarkov.Server.Core.Services.Modding.Custom;
+using SPTarkov.Server.Core.Models.Spt.Tables;
+using HoodsEnergyDrinks_CSharp;
+using SPTarkov.Server.Core.Helpers.Profile;
+using SPTarkov.Server.Core.Helpers.Items;
+
+namespace SPT_GamblerTrader_CSharp;
+
+
+[Injectable(TypePriority = OnLoadOrder.TraderRegistration)]
+public class GamblerTrader(
+    ISptLogger<GamblerTrader> logger,
+    ModHelper modHelper,
+    ProfileHelper profileHelper,
+    ItemHelper itemHelper,
+    InventoryHelper inventoryHelper,
+    TemplateTable templateTable,
+    //DatabaseServer db,
+    TraderConfig traderConfig,
+    TradersTable traderTable,
+    //DatabaseService ds,
+    ImageRouter imageRouter,
+    RagfairConfig ragfairConfig,
+    TimeUtil timeUtil,
+    ICloner cloner,
+    FluentTraderAssortCreator assortCreator,
+    AddCustomTraderHelper addCustomTraderHelper,
+    CustomItemService customItemService
+) : IOnLoad
+{
+
+    private static GamblerData? gamblerData;
+
+    public Task OnLoadAsync(CancellationToken cancellationToken)
+    {
+        new OpenRandomLootContainerPatch().Enable();
+        new LevelUpPatch().Enable();
+        var pathToMod = modHelper.GetAbsolutePathToModFolder(Assembly.GetExecutingAssembly());
+        var configPath = System.IO.Path.GetFullPath(System.IO.Path.Combine(pathToMod, "config"));
+        var lootBoxPath = Path.GetFullPath(Path.Combine(pathToMod, "lootbox-data"));
+        var config = modHelper.GetJsonDataFromFile<Config>(configPath, "config.jsonc");
+        var lootBoxInfo = modHelper.GetJsonDataFromFile<LootBoxInfo>(lootBoxPath, "lootBoxInfo.json");
+        var lootBoxData = modHelper.GetJsonDataFromFile<LootBoxData>(lootBoxPath, "lootBoxData.jsonc");
+        var weaponModData = modHelper.GetJsonDataFromFile<WeaponMods>(lootBoxPath, "WeaponMods.jsonc");
+        var traderImagePath = Path.Combine(pathToMod, "res/gambler.jpg");
+        var traderBase = modHelper.GetJsonDataFromFile<TraderBase>(pathToMod, "db/base.json");
+        imageRouter.AddRoute(traderBase.Avatar.Replace(".jpg", ""), traderImagePath);
+        addCustomTraderHelper.SetTraderUpdateTime(traderConfig, traderBase, config.trader_update_min_time, config.trader_update_max_time);
+        ragfairConfig.Traders.TryAdd(traderBase.Id, true);
+        addCustomTraderHelper.AddTraderWithEmptyAssortToDb(traderBase);
+        addCustomTraderHelper.AddTraderToLocales(traderBase, "Gambler", "Welcome warrior! I have many loot boxes for sale if you wish to try your luck.");
+        GamblerTrader.gamblerData = new GamblerData(modHelper, profileHelper, itemHelper, inventoryHelper, templateTable, traderTable, assortCreator, config, lootBoxInfo, lootBoxData, weaponModData, logger, traderBase.Id);
+        lootBoxInfo.DescEvaluation(config, gamblerData);
+        var itemCreator = new ItemCreator(gamblerData);
+        itemCreator.BuildItems(customItemService);
+        //gamblerData.price = new(gamblerData);
+        //gamblerData.price.GeneratecontainerPrices();
+        var gamblerTraderHelper = new GamblerTraderHelper(gamblerData);
+        gamblerTraderHelper.AddSingleItemToTrader(gamblerData.traderId);
+
+        // Flea Ban Container
+        foreach (var (name, props) in gamblerData.lootBoxInfo.Items)
+        {
+            var itemConfig = gamblerData.config.Items[name];
+            if (itemConfig.flea_banned)
+            {
+                if (ragfairConfig is not null)
+                {
+                    //gamblerData.logger.Info($"Flea Banned {props._id}");
+                    ragfairConfig.Dynamic.Blacklist.Custom.Add(props._id);
+                }
+            }
+        }
+        logger.Success("[Gambler Trader] Loaded Successfully! Happy Gambling :)");
+
+        return Task.CompletedTask;
+    }
+
+    [Injectable(TypePriority = -1)]
+    public class GetSessionIdRouter : StaticRouter
+    {
+        public GetSessionIdRouter(JsonUtil jsonUtil) : base(jsonUtil, [
+            new RouteAction<EmptyRequestData>(
+                "/client/survey",
+                async (url, info, sessionID, output, CancellationToken) => {
+                    //gamblerData.logger.Success($"sessionId = {sessionID}");
+                    gamblerData.sessionId = sessionID;
+                    var loyaltyLevel = GetLoyaltyLevel(sessionID);
+                    gamblerData.loyaltyLevel = loyaltyLevel;
+                    // Loyalty level is not default. Gambler needs update stored loyalty lvl and refresh assort 
+                    RefreshTraderAssort();
+                    //if(gamblerData.loyaltyLevel != 1) {
+                        //RefreshTraderAssort();
+                    //}
+                    return output;
+                }
+            )
+        ])
+        {}
+    }
+
+    [Injectable(TypePriority = OnLoadOrder.Preload)]
+    public class LevelUpPatch : AbstractPatch
+    {
+        protected override MethodBase? GetTargetMethod()
+        {
+            var tradertHelper = typeof(TraderHelper);
+            return tradertHelper.GetMethod(
+                "LevelUp",
+                [
+                    typeof(MongoId),
+                    typeof(PmcData)
+                ]
+            );
+        }
+
+        [PatchPrefix]
+        public static bool Prefix(
+            MongoId traderId,
+            PmcData pmcData
+        )
+        {
+            // Checks if Gambler leveled up and refreshes assort
+            if(traderId == gamblerData.traderId)
+            {
+                var originalLevel = gamblerData.loyaltyLevel;
+                var loyaltyLevels = gamblerData.traderTable.GetTrader(traderId).Base.LoyaltyLevels;
+                var targetLevel = 0;
+                foreach (var loyaltyLevel in loyaltyLevels)
+                {
+                    if (
+                        loyaltyLevel.MinLevel <= pmcData.Info.Level
+                        && loyaltyLevel.MinSalesSum <= pmcData.TradersInfo[traderId].SalesSum
+                        && loyaltyLevel.MinStanding <= pmcData.TradersInfo[traderId].Standing
+                        && targetLevel < 4
+                    )
+                    {
+                        targetLevel++;
+                    }
+                }
+                if (targetLevel > originalLevel)
+                {
+                    gamblerData.loyaltyLevel++;
+                    RefreshTraderAssort();
+                    
+                }
+            }
+            // run original TraderHelper.LevelUp()
+            return true;
+        }
+    }
+
+    public static void RefreshTraderAssort()
+    {
+        ClearAssort();
+        var gamblerTraderHelper = new GamblerTraderHelper(gamblerData);
+        if(gamblerData.price is null)
+        {
+            //gamblerData.price = new(gamblerData);
+            //gamblerData.price.GeneratecontainerPrices();
+        }
+        // Will automatically update prices by checking new Loyalty Level
+        gamblerTraderHelper.AddSingleItemToTrader(gamblerData.traderId);
+    }
+
+    public static void ClearAssort()
+    {
+        var databaseService = gamblerData.traderTable;
+        var trader = databaseService?.GetTrader(gamblerData.traderId);
+        trader.Assort.Items = [];
+        trader.Assort.BarterScheme = [];
+        trader.Assort.LoyalLevelItems = [];
+    }
+
+    public static int GetLoyaltyLevel(MongoId sessionId)
+    {
+        //gamblerData.logger.Success($"GetLoyaltyLevel()...");
+        var profileHelper = gamblerData.profileHelper;
+        var profileData = profileHelper?.GetFullProfile(sessionId);
+        /*
+        if(profileData.CharacterData.PmcData.TradersInfo is null)
+        {
+            // Profile has just been created
+            // Could cause an issue if the profile is a dev profile...
+            gamblerData.logger.Info($"GetLoyaltyLevel() returning level {1}");
+            return 1;
+        }
+        */
+        var gamblerTrader = profileData?.CharacterData?.PmcData?.TradersInfo[gamblerData.traderId];
+        var loyaltyLevel = gamblerTrader.LoyaltyLevel;
+        var standing = gamblerTrader.Standing;
+        // Handles developer character creation
+        //if(loyaltyLevel == 1 && standing == 6)
+        if(standing == 6)
+        {
+            //gamblerData.logger.Success($"GetLoyaltyLevel() Returning 4 for dev character");
+            return 4;
+        }
+        //gamblerData.logger.Info($"GetLoyaltyLevel() returning level {(int)loyaltyLevel}");
+        return (int)loyaltyLevel;
+    }
+
+    [Injectable(TypePriority = OnLoadOrder.Preload)]
+    public class OpenRandomLootContainerPatch : AbstractPatch
+    {
+        protected override MethodBase? GetTargetMethod()
+        {
+            var inventoryController = typeof(InventoryController);
+            return inventoryController.GetMethod(
+                "OpenRandomLootContainer",
+                [
+                    typeof(PmcData),
+                    typeof(OpenRandomLootContainerRequestData),
+                    typeof(MongoId),
+                    typeof(ItemEventRouterResponse)
+                ]
+            );
+        }
+
+        [PatchPrefix]
+        public static bool Prefix(
+            InventoryController __instance,
+            PmcData pmcData,
+            OpenRandomLootContainerRequestData request,
+            MongoId sessionId,
+            ItemEventRouterResponse output
+            //ItemHelper itemHelper,
+            //InventoryHelper inventoryHelper,
+            //NotificationSendHelper notificationSendHelper
+        )
+        {
+            var logger = gamblerData.logger;
+            var itemHelper = gamblerData.itemHelper;
+            var inventoryHelper = gamblerData.inventoryHelper;
+            //var notificationSendHelper = ServiceLocator.ServiceProvider.GetService<NotificationSendHelper>();
+            var openedItem = pmcData.Inventory.Items.Find(x => x.Id == request.Item);
+            var containerDetails = itemHelper.GetItem(openedItem.Template);
+            var isGamblingContainer = containerDetails.Value.Properties.Name;
+
+            //logger.Success("[Gambler Trader] OpenRandomLootContainer intercepted by Gambler Trader");
+            if (isGamblingContainer.Contains("gambling_"))
+            {
+                AddItemsDirectRequest newItemsRequest = new()
+                {
+                    ItemsWithModsToAdd = [],
+                    FoundInRaid = true,
+                    UseSortingTable = true
+                };
+
+                // Prevent original OpenRandomLootContainer from running 
+                if (gamblerData is null) return false;
+
+                Gamble gamble = new Gamble(GamblerTrader.gamblerData, isGamblingContainer);
+                gamble.NewGamble();
+
+                if (gamble.newItemsRequest?.ItemsWithModsToAdd?.Count() != 0)
+                {
+                    newItemsRequest.ItemsWithModsToAdd = gamble.newItemsRequest.ItemsWithModsToAdd;
+                    newItemsRequest.FoundInRaid = gamble.newItemsRequest?.FoundInRaid;
+                    if (inventoryHelper.CanPlaceItemsInInventory(sessionId, newItemsRequest.ItemsWithModsToAdd))
+                    {
+                        inventoryHelper.RemoveItem(pmcData, request.Item, sessionId, output);
+                        inventoryHelper.AddItemsToStash(sessionId, newItemsRequest, pmcData, output);
+                    }
+                    else
+                    {
+                        //mailSendService.SendSystemMessageToPlayer(sessionId, "Inventory Is Full!", null, null);
+                        logger.Error("[Gambler Trader] Cannot Open Container! Inventory Is Full!");
+                    }
+                }
+                else // reward was nothing
+                {
+                    inventoryHelper.RemoveItem(pmcData, request.Item, sessionId, output);
+                }
+                //gamblerData.logger.Success($"LoyaltyLvl = {gamblerData.loyaltyLevel}");
+                // reset to its null state for next loadout generation
+                gamblerData.orginalContainerName = null;
+                return false;
+            }
+            // run original OpenRandomLootContainer
+            return true;
+        }
+    }
+}
