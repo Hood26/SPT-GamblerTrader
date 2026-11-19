@@ -84,7 +84,7 @@ public class LoadoutUtil(ISptLogger<GamblerTrader> logger, TemplateTable templat
             {1, 0}, // Early Game Loadout - > Early Game ammo
             {2, 1}, // Mid Game Loadout -> Mid Game ammo
             {3, 2}, // Late Game Loadout -> Late Game ammo
-            {4, 1}  // Cursed Loadout -> Mid Game Ammo (probably change this in the future to add randomness)
+            {4, 2}  // Cursed Loadout -> Mid Game Ammo (probably change this in the future to add randomness)
                     //   - Might want to have this depend on the weapon generated. Late game weapon should have
                     //     Late game ammo.
         };

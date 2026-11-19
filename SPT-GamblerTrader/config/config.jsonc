@@ -10,9 +10,9 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 100000,
-      "flea_price_roubles": 115000,
-      "handbook_price_roubles": 100000,
+      "trader_price_roubles": 200000,
+      "flea_price_roubles": 250000,
+      "handbook_price_roubles": 200000,
       "trader_stock": 999,
       "loyalty_level": 2,
       "profit_percentage": 1.0,
@@ -22,10 +22,10 @@
           "1 Million Roubles": 5.0,
           "500K Roubles": 7.5,
           "250K Roubles": 10.0,
-          "100K Roubles": 15.0,
-          "50K Roubles": 20.0,
-          "25K Roubles": 20.0,
-          "10K Roubles": 20.0
+          "100K Roubles": 25.0,
+          "50K Roubles": 25.0,
+          "25K Roubles": 15.0,
+          "10K Roubles": 10.0
         }
       ]
     },
@@ -216,7 +216,7 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 500,
+      "trader_price_roubles": 700,
       "trader_currency_type": "dollars",
       "flea_price_roubles": 115000,
       "handbook_price_roubles": 100000,
@@ -225,14 +225,14 @@
       "profit_percentage": 1.0,
       "odds": [
         {
-          "10K Dollars": 2.5,
-          "5K Dollars": 5.0,
-          "2.5K Dollars": 7.5,
+          "10K Dollars": 1.5,
+          "5K Dollars": 3.0,
+          "2.5K Dollars": 5.5,
           "1K Dollars": 10.0,
-          "500 Dollars": 15.0,
-          "250 Dollars": 20.0,
+          "500 Dollars": 20.0,
+          "250 Dollars": 25.0,
           "100 Dollars": 20.0,
-          "50 Dollars": 20.0
+          "50 Dollars": 15.0
         }
       ]
     },
@@ -432,7 +432,7 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 500,
+      "trader_price_roubles": 700,
       "trader_currency_type": "euros",
       "flea_price_roubles": 115000,
       "handbook_price_roubles": 100000,
@@ -441,14 +441,14 @@
       "profit_percentage": 1.0,
       "odds": [
         {
-          "10K Euros": 2.5,
-          "5K Euros": 5.0,
-          "2.5K Euros": 7.5,
+          "10K Euros": 1.5,
+          "5K Euros": 3.0,
+          "2.5K Euros": 5.5,
           "1K Euros": 10.0,
-          "500 Euros": 15.0,
-          "250 Euros": 20.0,
+          "500 Euros": 20.0,
+          "250 Euros": 25.0,
           "100 Euros": 20.0,
-          "50 Euros": 20.0
+          "50 Euros": 15.0
         }
       ]
     },
@@ -1632,7 +1632,7 @@
     "gambling_weapon_mystery_box": {
       "enable": true,
       "progressive": true,
-      "progressive_prices": [55000, 70000, 120000, 175000],
+      "progressive_prices": [50000, 65000, 115000, 170000],
       "manual_pricing": false,
       "sold_by_trader": true,
       "flea_banned": true,
@@ -1681,7 +1681,7 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 50000,
+      "trader_price_roubles": 45000,
       "flea_price_roubles": 115000,
       "handbook_price_roubles": 65000,
       "trader_stock": 999,
@@ -1700,7 +1700,7 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 65000,
+      "trader_price_roubles": 70000,
       "flea_price_roubles": 115000,
       "handbook_price_roubles": 100000,
       "trader_stock": 999,
@@ -1738,7 +1738,7 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 225000,
+      "trader_price_roubles": 200000,
       "flea_price_roubles": 115000,
       "handbook_price_roubles": 100000,
       "trader_stock": 999,
@@ -1757,7 +1757,7 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 180000,
+      "trader_price_roubles": 170000,
       "flea_price_roubles": 115000,
       "handbook_price_roubles": 100000,
       "trader_stock": 999,
@@ -1770,10 +1770,326 @@
         }
       ]
     },
+    "gambling_pistol_weapon_mystery_box": {
+      "enable": true,
+      "progressive": true,
+      "progressive_prices": [28500, 30000, 55000, 75000],
+      "manual_pricing": false,
+      "sold_by_trader": true,
+      "flea_banned": true,
+      "found_in_raid_status": false,
+      "trader_price_roubles": 55000,
+      "flea_price_roubles": 100000,
+      "handbook_price_roubles": 60000,
+      "trader_stock": 999,
+      "loyalty_level": 1,
+      "profit_percentage": 1.0,
+      "odds": [
+        {
+          "Late Game Weapon": 0,
+          "Mid Game Weapon": 0,
+          "Early Game Weapon": 40,
+          "Scav Weapon": 60.0
+        },
+        {
+          "Late Game Weapon": 0.0,
+          "Mid Game Weapon": 10.0,
+          "Early Game Weapon": 60.0,
+          "Scav Weapon": 30.0
+        },
+        {
+          "Late Game Weapon": 10.0,
+          "Mid Game Weapon": 60.0,
+          "Early Game Weapon": 25.0,
+          "Scav Weapon": 5.0
+        },
+        {
+          "Late Game Weapon": 60.0,
+          "Mid Game Weapon": 30.0,
+          "Early Game Weapon": 7.5,
+          "Scav Weapon": 2.5
+        }
+      ]
+    },
+    "gambling_smg_weapon_mystery_box": {
+      "enable": true,
+      "progressive": true,
+      "progressive_prices": [45000, 55000, 90000, 135000],
+      "manual_pricing": false,
+      "sold_by_trader": true,
+      "flea_banned": true,
+      "found_in_raid_status": false,
+      "trader_price_roubles": 55000,
+      "flea_price_roubles": 100000,
+      "handbook_price_roubles": 60000,
+      "trader_stock": 999,
+      "loyalty_level": 1,
+      "profit_percentage": 1.0,
+      "odds": [
+        {
+          "Late Game Weapon": 0,
+          "Mid Game Weapon": 0,
+          "Early Game Weapon": 40,
+          "Scav Weapon": 60.0
+        },
+        {
+          "Late Game Weapon": 0.0,
+          "Mid Game Weapon": 10.0,
+          "Early Game Weapon": 60.0,
+          "Scav Weapon": 30.0
+        },
+        {
+          "Late Game Weapon": 10.0,
+          "Mid Game Weapon": 60.0,
+          "Early Game Weapon": 25.0,
+          "Scav Weapon": 5.0
+        },
+        {
+          "Late Game Weapon": 60.0,
+          "Mid Game Weapon": 30.0,
+          "Early Game Weapon": 7.5,
+          "Scav Weapon": 2.5
+        }
+      ]
+    },
+    "gambling_shotgun_weapon_mystery_box": {
+      "enable": true,
+      "progressive": true,
+      "progressive_prices": [32500, 40000, 77500, 100000],
+      "manual_pricing": false,
+      "sold_by_trader": true,
+      "flea_banned": true,
+      "found_in_raid_status": false,
+      "trader_price_roubles": 55000,
+      "flea_price_roubles": 100000,
+      "handbook_price_roubles": 60000,
+      "trader_stock": 999,
+      "loyalty_level": 1,
+      "profit_percentage": 1.0,
+      "odds": [
+        {
+          "Late Game Weapon": 0,
+          "Mid Game Weapon": 0,
+          "Early Game Weapon": 40,
+          "Scav Weapon": 60.0
+        },
+        {
+          "Late Game Weapon": 0.0,
+          "Mid Game Weapon": 10.0,
+          "Early Game Weapon": 60.0,
+          "Scav Weapon": 30.0
+        },
+        {
+          "Late Game Weapon": 10.0,
+          "Mid Game Weapon": 60.0,
+          "Early Game Weapon": 25.0,
+          "Scav Weapon": 5.0
+        },
+        {
+          "Late Game Weapon": 60.0,
+          "Mid Game Weapon": 30.0,
+          "Early Game Weapon": 7.5,
+          "Scav Weapon": 2.5
+        }
+      ]
+    },
+    "gambling_ar_weapon_mystery_box": {
+      "enable": true,
+      "progressive": true,
+      "progressive_prices": [65000, 70000, 137500, 200000],
+      "manual_pricing": false,
+      "sold_by_trader": true,
+      "flea_banned": true,
+      "found_in_raid_status": false,
+      "trader_price_roubles": 55000,
+      "flea_price_roubles": 100000,
+      "handbook_price_roubles": 60000,
+      "trader_stock": 999,
+      "loyalty_level": 1,
+      "profit_percentage": 1.0,
+      "odds": [
+        {
+          "Late Game Weapon": 0,
+          "Mid Game Weapon": 0,
+          "Early Game Weapon": 40,
+          "Scav Weapon": 60.0
+        },
+        {
+          "Late Game Weapon": 0.0,
+          "Mid Game Weapon": 10.0,
+          "Early Game Weapon": 60.0,
+          "Scav Weapon": 30.0
+        },
+        {
+          "Late Game Weapon": 10.0,
+          "Mid Game Weapon": 60.0,
+          "Early Game Weapon": 25.0,
+          "Scav Weapon": 5.0
+        },
+        {
+          "Late Game Weapon": 60.0,
+          "Mid Game Weapon": 30.0,
+          "Early Game Weapon": 7.5,
+          "Scav Weapon": 2.5
+        }
+      ]
+    },
+    "gambling_sniper_weapon_mystery_box": {
+      "enable": true,
+      "progressive": true,
+      "progressive_prices": [57500, 70000, 115000, 170000],
+      "manual_pricing": false,
+      "sold_by_trader": true,
+      "flea_banned": true,
+      "found_in_raid_status": false,
+      "trader_price_roubles": 55000,
+      "flea_price_roubles": 100000,
+      "handbook_price_roubles": 60000,
+      "trader_stock": 999,
+      "loyalty_level": 2,
+      "profit_percentage": 1.0,
+      "odds": [
+        {
+          "Late Game Weapon": 0,
+          "Mid Game Weapon": 0,
+          "Early Game Weapon": 40,
+          "Scav Weapon": 60.0
+        },
+        {
+          "Late Game Weapon": 0.0,
+          "Mid Game Weapon": 10.0,
+          "Early Game Weapon": 60.0,
+          "Scav Weapon": 30.0
+        },
+        {
+          "Late Game Weapon": 10.0,
+          "Mid Game Weapon": 60.0,
+          "Early Game Weapon": 25.0,
+          "Scav Weapon": 5.0
+        },
+        {
+          "Late Game Weapon": 60.0,
+          "Mid Game Weapon": 30.0,
+          "Early Game Weapon": 7.5,
+          "Scav Weapon": 2.5
+        }
+      ]
+    },
+    "gambling_dmr_weapon_mystery_box": {
+      "enable": true,
+      "progressive": true,
+      "progressive_prices": [85000, 95000, 167500, 240000],
+      "manual_pricing": false,
+      "sold_by_trader": true,
+      "flea_banned": true,
+      "found_in_raid_status": false,
+      "trader_price_roubles": 55000,
+      "flea_price_roubles": 100000,
+      "handbook_price_roubles": 60000,
+      "trader_stock": 999,
+      "loyalty_level": 2,
+      "profit_percentage": 1.0,
+      "odds": [
+        {
+          "Late Game Weapon": 0,
+          "Mid Game Weapon": 0,
+          "Early Game Weapon": 40,
+          "Scav Weapon": 60.0
+        },
+        {
+          "Late Game Weapon": 0.0,
+          "Mid Game Weapon": 10.0,
+          "Early Game Weapon": 60.0,
+          "Scav Weapon": 30.0
+        },
+        {
+          "Late Game Weapon": 10.0,
+          "Mid Game Weapon": 60.0,
+          "Early Game Weapon": 25.0,
+          "Scav Weapon": 5.0
+        },
+        {
+          "Late Game Weapon": 60.0,
+          "Mid Game Weapon": 30.0,
+          "Early Game Weapon": 7.5,
+          "Scav Weapon": 2.5
+        }
+      ]
+    },
+    "gambling_cursed_weapon_mystery_box": {
+      "enable": true,
+      "progressive": true,
+      "progressive_prices": [77777, 77777, 266666, 266666],
+      "manual_pricing": false,
+      "sold_by_trader": true,
+      "flea_banned": true,
+      "found_in_raid_status": false,
+      "trader_price_roubles": 55000,
+      "flea_price_roubles": 100000,
+      "handbook_price_roubles": 60000,
+      "trader_stock": 999,
+      "loyalty_level": 3,
+      "profit_percentage": 1.0,
+      "odds": [
+        {
+          "Meme Weapon": 100.0
+        },
+        {
+          "Meme Weapon": 100.0
+        },
+        {
+          "Meme Weapon": 100.0
+        },
+        {
+          "Meme Weapon": 100.0
+        }
+      ]
+    },
+    "gambling_lmg_weapon_mystery_box": {
+      "enable": true,
+      "progressive": true,
+      "progressive_prices": [100000, 120000, 215000, 250000],
+      "manual_pricing": false,
+      "sold_by_trader": true,
+      "flea_banned": true,
+      "found_in_raid_status": false,
+      "trader_price_roubles": 55000,
+      "flea_price_roubles": 100000,
+      "handbook_price_roubles": 60000,
+      "trader_stock": 999,
+      "loyalty_level": 4,
+      "profit_percentage": 1.0,
+      "odds": [
+        {
+          "Late Game Weapon": 0,
+          "Mid Game Weapon": 0,
+          "Early Game Weapon": 40,
+          "Scav Weapon": 60.0
+        },
+        {
+          "Late Game Weapon": 0.0,
+          "Mid Game Weapon": 10.0,
+          "Early Game Weapon": 60.0,
+          "Scav Weapon": 30.0
+        },
+        {
+          "Late Game Weapon": 10.0,
+          "Mid Game Weapon": 90.0,
+          "Early Game Weapon": 0,
+          "Scav Weapon": 0
+        },
+        {
+          "Late Game Weapon": 70.0,
+          "Mid Game Weapon": 30.0,
+          "Early Game Weapon": 0,
+          "Scav Weapon": 0
+        }
+      ]
+    },
     "gambling_loadout_mystery_box": {
       "enable": true,
       "progressive": true,
-      "progressive_prices": [240000, 280000, 450000, 675000],
+      "progressive_prices": [230000, 265000, 450000, 650000],
       "manual_pricing": false,
       "sold_by_trader": true,
       "flea_banned": true,
@@ -1862,7 +2178,7 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 475000,
+      "trader_price_roubles": 450000,
       "flea_price_roubles": 115000,
       "handbook_price_roubles": 100000,
       "trader_stock": 999,
@@ -1906,7 +2222,7 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 615000,
+      "trader_price_roubles": 600000,
       "flea_price_roubles": 115000,
       "handbook_price_roubles": 100000,
       "trader_stock": 999,
@@ -1924,7 +2240,7 @@
     "gambling_pistol_loadout_mystery_box": {
       "enable": true,
       "progressive": true,
-      "progressive_prices": [180000, 220000, 375000, 575000],
+      "progressive_prices": [195000, 230000, 395000, 565000],
       "manual_pricing": false,
       "sold_by_trader": true,
       "flea_banned": true,
@@ -1965,7 +2281,7 @@
     "gambling_smg_loadout_mystery_box": {
       "enable": true,
       "progressive": true,
-      "progressive_prices": [225000, 260000, 415000, 650000],
+      "progressive_prices": [225000, 255000, 420000, 615000],
       "manual_pricing": false,
       "sold_by_trader": true,
       "flea_banned": true,
@@ -2006,7 +2322,7 @@
     "gambling_shotgun_loadout_mystery_box": {
       "enable": true,
       "progressive": true,
-      "progressive_prices": [210000, 250000, 400000, 625000],
+      "progressive_prices": [210000, 240000, 410000, 585000],
       "manual_pricing": false,
       "sold_by_trader": true,
       "flea_banned": true,
@@ -2047,7 +2363,7 @@
     "gambling_assault_rifle_loadout_mystery_box": {
       "enable": true,
       "progressive": true,
-      "progressive_prices": [260000, 300000, 475000, 725000],
+      "progressive_prices": [250000, 275000, 475000, 680000],
       "manual_pricing": false,
       "sold_by_trader": true,
       "flea_banned": true,
@@ -2088,7 +2404,7 @@
     "gambling_sniper_loadout_mystery_box": {
       "enable": true,
       "progressive": true,
-      "progressive_prices": [240000, 270000, 430000, 675000],
+      "progressive_prices": [240000, 270000, 460000, 660000],
       "manual_pricing": false,
       "sold_by_trader": true,
       "flea_banned": true,
@@ -2129,7 +2445,7 @@
     "gambling_dmr_loadout_mystery_box": {
       "enable": true,
       "progressive": true,
-      "progressive_prices": [265000, 300000, 480000, 750000],
+      "progressive_prices": [265000, 295000, 500000, 725000],
       "manual_pricing": false,
       "sold_by_trader": true,
       "flea_banned": true,
@@ -2211,7 +2527,7 @@
     "gambling_lmg_loadout_mystery_box": {
       "enable": true,
       "progressive": true,
-      "progressive_prices": [280000, 330000, 500000, 825000],
+      "progressive_prices": [280000, 330000, 575000, 850000],
       "manual_pricing": false,
       "sold_by_trader": true,
       "flea_banned": true,
@@ -2298,7 +2614,7 @@
     "gambling_injectors": {
       "enable": true,
       "progressive": true,
-      "progressive_prices": [22500, 25000, 38500, 44500],
+      "progressive_prices": [37500, 40000, 55000, 60000],
       "manual_pricing": false,
       "sold_by_trader": true,
       "flea_banned": true,
@@ -2337,7 +2653,7 @@
       ]
     },
     "gambling_keycards": {
-      "enable": true,
+      "enable": false,
       "progressive": false,
       "manual_pricing": false,
       "sold_by_trader": true,
@@ -2351,19 +2667,19 @@
       "profit_percentage": 1.0,
       "odds": [
         {
-          "Labs Access Keycard": 20.0,
-          "21WS Keycard": 10.0,
-          "11SR Keycard": 10.0,
-          "Blue Marking Keycard": 10.0,
-          "Labs Residential Unit Keycard": 10.0,
-          "Labs Yellow Keycard": 7.5,
-          "Labrys Access Keycard": 7.5,
-          "Labs Violet Keycard": 7.5,
+          "Labs Access Keycard": 40.0,
+          "21WS Keycard": 7.0,
+          "11SR Keycard": 7.0,
+          "Blue Marking Keycard": 7.0,
+          "Labs Residential Unit Keycard": 7.0,
+          "Labs Yellow Keycard": 6.5,
+          "Labrys Access Keycard": 6.5,
+          "Labs Violet Keycard": 6.0,
           "Labs Blue Keycard": 5.0,
-          "Labs Black Keycard": 5.0,
-          "Labs Green Keycard": 2.5,
-          "Labs Red Keycard": 2.5,
-          "Terragroup Storage Keycard": 2.5
+          "Labs Black Keycard": 3.5,
+          "Labs Green Keycard": 2.0,
+          "Labs Red Keycard": 1.5,
+          "Terragroup Storage Keycard": 1.0
         }
       ]
     },
@@ -2954,7 +3270,7 @@
     "gambling_armor_mystery_box": {
       "enable": true,
       "progressive": true,
-      "progressive_prices": [58500, 74000, 150000, 240000],
+      "progressive_prices": [58500, 74000, 127500, 225000],
       "manual_pricing": false,
       "sold_by_trader": true,
       "flea_banned": true,
@@ -3018,7 +3334,7 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 68500,
+      "trader_price_roubles": 60000,
       "flea_price_roubles": 115000,
       "handbook_price_roubles": 100000,
       "trader_stock": 999,
@@ -3037,7 +3353,7 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 165000,
+      "trader_price_roubles": 137500,
       "flea_price_roubles": 115000,
       "handbook_price_roubles": 100000,
       "trader_stock": 999,
@@ -3056,7 +3372,7 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 290000,
+      "trader_price_roubles": 285000,
       "flea_price_roubles": 115000,
       "handbook_price_roubles": 100000,
       "trader_stock": 999,
@@ -3075,7 +3391,7 @@
       "sold_by_trader": true,
       "flea_banned": true,
       "found_in_raid_status": false,
-      "trader_price_roubles": 245000,
+      "trader_price_roubles": 215000,
       "flea_price_roubles": 115000,
       "handbook_price_roubles": 100000,
       "trader_stock": 999,
@@ -3228,7 +3544,7 @@
     "gambling_backpack_mystery_box": {
       "enable": true,
       "progressive": true,
-      "progressive_prices": [38500, 42000, 62000, 90000],
+      "progressive_prices": [36500, 39500, 58500, 90000],
       "manual_pricing": false,
       "sold_by_trader": true,
       "flea_banned": true,
@@ -3542,7 +3858,7 @@
     }
   },
 
-  /// Attachments that are skiped during mystery box price generation
+  /// Base weapon attachments that are skiped during mystery box price generation
   "weapon_base_attachments": [
     "5c0e2ff6d174af02a1659d4a", // AR-15 ADAR 2-15 wooden stock
     "5aaa5e60e5b5b000140293d6", // 5.56x45 Magpul PMAG 10 GEN M3 STANAG 10-round magazine

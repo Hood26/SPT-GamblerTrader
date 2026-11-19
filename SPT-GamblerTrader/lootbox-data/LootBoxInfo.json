@@ -208,7 +208,7 @@
         "height": 1,
         "name": "Mystery Euros Wallet",
         "shortName": "Mystery Wallet",
-        "desc": "Wager your Euros to win more or lose it all!\n==============================\n50 Euros - {50 Euros}%\n100 Euros - {100 Euros}%\n250 Euros - {250 Euros}%\n500 Euros - {500 Euros}%\n1K Euros - {1K Euros}%\n2.5K Euros - {2.5K Euros}%\n5K Euros - {5K Euros}%\n10K Euros - {5K Euros}%"
+        "desc": "Wager your Euros to win more or lose it all!\n==============================\n50 Euros - {50 Euros}%\n100 Euros - {100 Euros}%\n250 Euros - {250 Euros}%\n500 Euros - {500 Euros}%\n1K Euros - {1K Euros}%\n2.5K Euros - {2.5K Euros}%\n5K Euros - {5K Euros}%\n10K Euros - {10K Euros}%"
       },
       "gambling_coinflip_50_euros": {
         "_id": "67b7b98b4767af842e052001",
@@ -560,6 +560,86 @@
         "shortName": "Weapon",
         "desc": "Contains over 2000 weapons that can be seen that are usually found during the mid to later stages of Tarkov.\n==============================\nLate Game Weapon - {Late Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%"
       },
+      "gambling_pistol_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e054006",
+        "_name": "gambling_pistol_weapon_mystery_box",
+        "prefab": "assets/weapon_pistol_mystery_box.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "Pistol Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Randomly generates a pistol.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%"
+      },
+      "gambling_smg_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e054007",
+        "_name": "gambling_smg_weapon_mystery_box",
+        "prefab": "assets/weapon_smg_mystery_box.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "SMG Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Randomly generates a submachine gun..\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%"
+      },
+      "gambling_shotgun_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e054008",
+        "_name": "gambling_shotgun_weapon_mystery_box",
+        "prefab": "assets/weapon_shotgun_mystery_box.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "Shotgun Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Randomly generates a shotgun.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%"
+      },
+      "gambling_ar_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e054009",
+        "_name": "gambling_ar_weapon_mystery_box",
+        "prefab": "assets/weapon_ar_mystery_box.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "Assault Rifle Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Randomly generates an assault rifle.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%"
+      },
+      "gambling_sniper_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e05400a",
+        "_name": "gambling_sniper_weapon_mystery_box",
+        "prefab": "assets/weapon_sniper_mystery_box.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "Sniper Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Randomly generates a sniper.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%"
+      },
+      "gambling_dmr_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e05400b",
+        "_name": "gambling_dmr_weapon_mystery_box",
+        "prefab": "assets/weapon_dmr_mystery_box.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "DMR Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Randomly generates a DMR.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%"
+      },
+      "gambling_cursed_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e05400c",
+        "_name": "gambling_cursed_weapon_mystery_box",
+        "prefab": "assets/weapon_cursed_mystery_box.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "Cursed Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Randomly generates a cursed/meme weapon."
+      },
+      "gambling_lmg_weapon_mystery_box": {
+        "_id": "67b7b98b4767af842e05400d",
+        "_name": "gambling_lmg_weapon_mystery_box",
+        "prefab": "assets/weapon_lmg_mystery_box.bundle",
+        "width": 5,
+        "height": 2,
+        "name": "LMG Weapon Mystery Box",
+        "shortName": "Weapon",
+        "desc": "Randomly generates an LMG.\n==============================\nLoyalty Level 1 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 2 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 3 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%\n==============================\nLoyalty Level 4 Odds:\nScav Weapon - {Scav Weapon}%\nEarly Game Weapon - {Early Game Weapon}%\nMid Game Weapon - {Mid Game Weapon}%\nLate Game Weapon - {Late Game Weapon}%"
+      },
       "gambling_loadout_mystery_box": {
         "_id": "67b7b98b4767af842e055000",
         "_name": "gambling_loadout_mystery_box",
@@ -628,7 +708,7 @@
         "height": 3,
         "name": "Pistol Loadout Mystery Box",
         "shortName": "Loadout",
-        "desc": "This loadout randomly generates a loadout with a guaranteed pistol.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+        "desc": "Randomly generates a loadout with a guaranteed pistol.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
       },
       "gambling_smg_loadout_mystery_box": {
         "_id": "67b7b98b4767af842e055601",
@@ -638,7 +718,7 @@
         "height": 3,
         "name": "SMG Loadout Mystery Box",
         "shortName": "Loadout",
-        "desc": "This loadout randomly generates a loadout with a guaranteed SMG.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+        "desc": "Randomly generates a loadout with a guaranteed SMG.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
       },
       "gambling_shotgun_loadout_mystery_box": {
         "_id": "67b7b98b4767af842e055602",
@@ -648,7 +728,7 @@
         "height": 3,
         "name": "Shotgun Loadout Mystery Box",
         "shortName": "Loadout",
-        "desc": "This loadout randomly generates a loadout with a guaranteed Shotgun.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+        "desc": "Randomly generates a loadout with a guaranteed Shotgun.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
       },
       "gambling_assault_rifle_loadout_mystery_box": {
         "_id": "67b7b98b4767af842e055603",
@@ -658,7 +738,7 @@
         "height": 3,
         "name": "Assault Rifle Loadout Mystery Box",
         "shortName": "Loadout",
-        "desc": "This loadout randomly generates a loadout with a guaranteed assault rifle.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+        "desc": "Randomly generates a loadout with a guaranteed assault rifle.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
       },
       "gambling_sniper_loadout_mystery_box": {
         "_id": "67b7b98b4767af842e055604",
@@ -668,7 +748,7 @@
         "height": 3,
         "name": "Sniper Loadout Mystery Box",
         "shortName": "Loadout",
-        "desc": "This loadout randomly generates a loadout with a guaranteed Sniper.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+        "desc": "Randomly generates a loadout with a guaranteed Sniper.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
       },
       "gambling_dmr_loadout_mystery_box": {
         "_id": "67b7b98b4767af842e055605",
@@ -678,7 +758,7 @@
         "height": 3,
         "name": "DMR Loadout Mystery Box",
         "shortName": "Loadout",
-        "desc": "This loadout randomly generates a loadout with a guaranteed Marksman Rifle.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+        "desc": "Randomly generates a loadout with a guaranteed Marksman Rifle.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
       },
       "gambling_cursed_loadout_mystery_box": {
         "_id": "67b7b98b4767af842e055606",
@@ -688,7 +768,7 @@
         "height": 3,
         "name": "Cursed Loadout Mystery Box",
         "shortName": "Loadout",
-        "desc": "This loadout randomly generates a loadout with a guaranteed Cursed weapon. Beware! This loadout is not for the faint of heart.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+        "desc": "Randomly generates a loadout with a guaranteed Meme/Cursed weapon. Beware! This loadout is not for the faint of heart.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
       },
       "gambling_lmg_loadout_mystery_box": {
         "_id": "67b7b98b4767af842e055607",
@@ -698,7 +778,7 @@
         "height": 3,
         "name": "LMG Loadout Mystery Box",
         "shortName": "Loadout",
-        "desc": "This loadout randomly generates a loadout with a guaranteed LMG.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
+        "desc": "Randomly generates a loadout with a guaranteed LMG.\n==============================\nLoyalty Level 1 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 2 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 3 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%\n==============================\nLoyalty Level 4 Odds:\nScav Loadout - {Scav Loadout}%\nEarly Game Loadout - {Early Game Loadout}%\nMid Game Loadout - {Mid Game Loadout}%\nLate Game Loadout - {Late Game Loadout}%"
       },
       "gambling_keys_customs": {
         "_id": "67b7b98b4767af842e056000",
@@ -978,7 +1058,7 @@
         "height": 3,
         "name": "Scav Armor Mystery Box",
         "shortName": "Armor",
-        "desc": "Randomly generates an armor that a scav would wear.\n==============================\nScav Armor - {Scav Armor}%"
+        "desc": "Randomly generates an armor that a scav would wear. Mostly low tier armors.\n==============================\nScav Armor - {Scav Armor}%"
       },
       "gambling_early_game_armor_mystery_box": {
         "_id": "67b7b98b4767af842e05b002",
@@ -988,7 +1068,7 @@
         "height": 3,
         "name": "Early Game Armor Mystery Box",
         "shortName": "Armor",
-        "desc": "Randomly generates an armor found during the early game of Tarkov.\n==============================\nEarly Game Armor - {Early Game Armor}%"
+        "desc": "Randomly generates an armor found during the early game of Tarkov. Mostly tier 3-4 armors\n==============================\nEarly Game Armor - {Early Game Armor}%"
       },
       "gambling_mid_game_armor_mystery_box": {
         "_id": "67b7b98b4767af842e05b003",
@@ -998,7 +1078,7 @@
         "height": 3,
         "name": "Mid Game Armor Mystery Box",
         "shortName": "Armor",
-        "desc": "Randomly generates an armor found during the mid game of Tarkov.\n==============================\nMid Game Armor - {Mid Game Armor}%"
+        "desc": "Randomly generates an armor found during the mid game of Tarkov. Mostly tier 4 armors with a small chance for tier 5.\n==============================\nMid Game Armor - {Mid Game Armor}%"
       },
       "gambling_late_game_armor_mystery_box": {
         "_id": "67b7b98b4767af842e05b004",
@@ -1008,7 +1088,7 @@
         "height": 3,
         "name": "Late Game Armor Mystery Box",
         "shortName": "Armor",
-        "desc": "Randomly generates an armor found during the late game of Tarkov.\n==============================\nLate Game Armor - {Late Game Armor}%"
+        "desc": "Randomly generates an armor found during the late game of Tarkov. Mostly tier 5-6 armors.\n==============================\nLate Game Armor - {Late Game Armor}%"
       },
       "gambling_premium_armor_mystery_box": {
         "_id": "67b7b98b4767af842e05b005",
@@ -1018,7 +1098,7 @@
         "height": 3,
         "name": "Premium Armor Mystery Box",
         "shortName": "Armor",
-        "desc": "Randomly generates a random mix of mid game and late game armors.\n==============================\nMid Game Armor  - {Mid Game Armor}%\nLate Game Armor - {Late Game Armor}%"
+        "desc": "Randomly generates a random mix of mid game and late game armors. Includes tier 4-6 armors\n==============================\nMid Game Armor  - {Mid Game Armor}%\nLate Game Armor - {Late Game Armor}%"
       },
       "gambling_coinflip_bitcoin": {
         "_id": "67b7b98b4767af842e05c000",

@@ -16,7 +16,7 @@ class GamblerTraderHelper(GamblerData gamblerData)
             //gamblerData.logger.Info($"Adding {name} to trader with id {traderId}");
             var itemProps = gamblerData.config.Items[name];
             var currencyType = getCurrencyType(itemProps.trader_currency_type);
-            if (itemProps.sold_by_trader)
+            if (itemProps.enable && itemProps.sold_by_trader)
             {
                 var newItem = gamblerData.assortCreator.CreateSingleAssortItem(props._id)
                     //.AddUnlimitedStackCount()

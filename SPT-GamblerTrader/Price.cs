@@ -16,8 +16,15 @@ public class Price(GamblerData gamblerData)
 
     public void GeneratecontainerPrices()
     {
+        var options = new JsonSerializerOptions
+        {
+            WriteIndented = true
+        };
         var config = gamblerData.config;
         var containerData = gamblerData.LootBoxData;
+
+        // Price testing
+        //WeaponMysteryPriceGenerate();
 
         // Test Containers
         //string testName = "gambling_ammo_12/70";
@@ -27,7 +34,7 @@ public class Price(GamblerData gamblerData)
         // Weapon Preset Testing
         //string testName = "gambling_weapon_mystery_box";
         //var testProps = config.Items[testName];
-        //containerAveragePrices.Add(testName, GetPresetcontainerAveragePrices(testName));
+        //containerAveragePrices.Add(testName, GetPresetContainerAveragePrices(testName));
 
         //gamblerData.logger.Info("\n\n\nNUMBER2\n\n\n");
 
@@ -38,7 +45,7 @@ public class Price(GamblerData gamblerData)
         // Helmet Testing
         //string testName = "gambling_armor_mystery_box";
         //var testProps = config.Items[testName];
-        //containerAveragePrices.Add(testName, GetPresetcontainerAveragePrices(testName));
+        //containerAveragePrices.Add(testName, GetPresetContainerAveragePrices(testName));
 
         foreach (var (name, props) in config.Items)
         {
@@ -60,7 +67,7 @@ public class Price(GamblerData gamblerData)
             }
             else if (currentRewards.RewardType == "Preset" && currentRewards.RewardContainer is null)
             {
-                containerAveragePrices.Add(name, GetPresetcontainerAveragePrices(name));
+                containerAveragePrices.Add(name, GetPresetContainerAveragePrices(name));
             }
             else if (currentRewards.RewardType == "Preset" && currentRewards.RewardContainer is not null)
             {
@@ -69,6 +76,8 @@ public class Price(GamblerData gamblerData)
         }
         
 
+        //gamblerData.logger.Success("Printing Container Average Prices...");
+        //gamblerData.logger.Info($"{JsonSerializer.Serialize(containerAveragePrices, options)}");
         GenerateOddsPrices();
         //gamblerData.logger.Success("Iterating throught Loadouts...");
         
@@ -92,15 +101,10 @@ public class Price(GamblerData gamblerData)
             }
         }
         
-        
 
         //gamblerData.logger.Info("GerneratecontainerAveragePrices...");
         //gamblerData.logger.Info($"{loyaltyLevelPrices.Count}");
-        var options = new JsonSerializerOptions
-        {
-            WriteIndented = true
-        };
-        //gamblerData.logger.Info($"{JsonSerializer.Serialize(loyaltyLevelPrices, options)}");
+        gamblerData.logger.Info($"{JsonSerializer.Serialize(loyaltyLevelPrices, options)}");
 
         //gamblerData.logger.Success("Weapon Mystery Box Prices per tier:");
         //gamblerData.logger.Info($"{JsonSerializer.Serialize(containerAveragePrices["gambling_weapon_mystery_box"], options)}");
@@ -108,8 +112,9 @@ public class Price(GamblerData gamblerData)
 
     // returns a list containing the average price per tier of a "Preset" only container
     // has to handle weapons, armors, and helmets
-    private List<double> GetPresetcontainerAveragePrices(string containerName)
+    private List<double> GetPresetContainerAveragePrices(string containerName)
     {
+        gamblerData.logger.Success($"GetPresetContainerAveragePrices() name = {containerName}");
         List<string> badHelmetSlots = ["helmet_top", "helmet_back", "helmet_ears", "Helmet_top", "Helmet_back", "Helmet_ears"];
         List<string> badArmorSlots = ["Soft_armor_front", "soft_armor_front",  "Soft_armor_back", "soft_armor_back", "Soft_armor_left", "soft_armor_left", "Soft_armor_right", "soft_armor_right", "Groin", "Groin_back", "Collar", "Shoulder_l", "Shoulder_r"];
         // contains all the prices for every item for all tiers
@@ -124,6 +129,7 @@ public class Price(GamblerData gamblerData)
                 double sumPresetPrice = 0;
                 var items = reward.Items;
                 int indexCount = 0; // Test code for pricing per weapon type: AR, smg, pistol,...
+                gamblerData.logger.Success("\nNext Preset...\n");
                 foreach (var item in items) // preset items
                 {
                     if (containerName.Contains("helmet")) //bad helmet slots
@@ -136,28 +142,39 @@ public class Price(GamblerData gamblerData)
                     }
                     else if (containerName.Contains("weapon")) // default attachments
                     {
-                        // Test code for pricing per weapon type: AR, smg, pistol,...
-                            //var tables = gamblerData.templateTable.GetTables();
-                            //var parent = tables.Templates.Items[item._tpl].Parent;
-                            //if(indexCount == 0 && parent != "5447b6254bdc2dc3278b4568") break; // Snipers
+                        // TEST CODE (REMOVE) for pricing per weapon type: AR, smg, pistol,...
+                        //var tables = gamblerData.templateTable;
+                        //var parent = tables.Items[item._tpl].Parent;
+                        //if(indexCount == 0 && parent != "5447b6254bdc2dc3278b4568") break; // Snipers
+                        // TEST CODE (REMOVE)
+
                         if (gamblerData.config.weapon_base_attachments.Contains(item._tpl)) continue;
                     }
                     var currentPrice = GetItemPrice(item._tpl, IsAmmo(containerName), containerName);
-                    //gamblerData.logger.Info($"price for item {GetItemDbName(item._tpl)} tpl = {item._tpl} price = {currentPrice}");
+                    gamblerData.logger.Info($"price for item {GetItemDbName(item._tpl)} tpl = {item._tpl} price = {currentPrice}");
                     sumPresetPrice += currentPrice;
                     indexCount++;
                 }
                 //gamblerData.logger.Info($"\n");
-                // Test code for pricing per weapon type: AR, smg, pistol,...
-                //if(sumPresetPrice != 0) currentIndexPrices.Add(sumPresetPrice); // add preset price to current tier
 
+                // TEST CODE (REMOVE) for pricing per weapon type: AR, smg, pistol,...
+                /*
+                if(sumPresetPrice != 0)
+                {
+                    currentIndexPrices.Add(sumPresetPrice); // add preset price to current tier
+                    continue;
+                }
+                */
+                // TEST CODE (REMOVE)
+
+                // REMOVE IF TESTING PRICES PER WEAPON TYPE
                 currentIndexPrices.Add(sumPresetPrice); // add preset price to current tier
             }
             //gamblerData.logger.Info($"\n");
-            //gamblerData.logger.Info($"count = {currentIndexPrices.Count}");
+            gamblerData.logger.Info($"count = {currentIndexPrices.Count}");
 
             //gamblerData.logger.Info($"\n");
-            //gamblerData.logger.Info($"{containerName} Prices for index = {string.Join(", ", currentIndexPrices)}");
+            gamblerData.logger.Info($"{containerName} Prices for index = {string.Join(", ", currentIndexPrices)}");
             allItemPrices.Add(currentIndexPrices); // add all current tiered prices
         }
 
@@ -333,9 +350,10 @@ public class Price(GamblerData gamblerData)
     // iterates through containerAveragePrices and evaluates loyaltyLevelPrices from the container odds to generate the full price of the container per loyalty level.
     private void GenerateOddsPrices()
     {
-        //gamblerData.logger.Success("GenerateOddsPrices...");
+    gamblerData.logger.Success("GenerateOddsPrices...");
         foreach (var (name, tieredPrices) in containerAveragePrices)
         {
+            gamblerData.logger.Info($"current name = {name}");
             List<double> currentOddsPrices = [];
             var containerConfig = gamblerData.config.Items[name];
             foreach (var currentOdds in containerConfig.odds)
@@ -346,6 +364,16 @@ public class Price(GamblerData gamblerData)
 
                 foreach (var (oddsName, odds) in currentOdds)
                 {
+                    /*
+                    var options = new JsonSerializerOptions
+                    {
+                        WriteIndented = true
+                    };
+                    gamblerData.logger.Success($"current oddsName = {oddsName} odds = {odds}");
+                    gamblerData.logger.Success($"current tieredPricesIndex = {tieredPricesIndex}");
+                    gamblerData.logger.Success($"current tieredPrices = ...");
+                    gamblerData.logger.Info($"{JsonSerializer.Serialize(tieredPrices, options)}");
+                    */
 
                     sum += tieredPrices[tieredPricesIndex] * (odds / 100);
                     //gamblerData.logger.Success($"sum = {sum} from {tieredPrices[tieredPricesIndex]} * {odds/100}");
@@ -415,8 +443,7 @@ public class Price(GamblerData gamblerData)
     // Container has a parent RewardContainer and prices have to retrieved from already calculated prices
     private List<double> GetRewardcontainerAveragePrices(string containerName)
     {
-        //gamblerData.logger.Success("GetRewardcontainerAveragePrices()...");
-        //gamblerData.logger.Success($"containerName = {containerName}");
+        gamblerData.logger.Success($"GetRewardcontainerAveragePrices()... containerName = {containerName}");
         var currentRewards = gamblerData.LootBoxData.Containers[containerName];
         // loop over rewards as we want to be able to handle premium contains that have two rewards
         List<double> prices = [];
@@ -476,6 +503,44 @@ public class Price(GamblerData gamblerData)
     {
         if(containerName.Contains("ammo")) return true;
         return false;
+    }
+
+    private void WeaponMysteryPriceGenerate()
+    {
+        Dictionary<string, int[]> containers = new()
+        {
+          { "Pistol", new [] { 90414, 66351, 28983, 31426 } },
+          { "Shotgun", new[] { 128500, 98820, 45446, 33559 } },
+          { "SMG", new[] { 170327, 116243, 65990, 53427 } },
+          { "Assault Rifle", new[] { 244056, 164619, 75960, 69858 } },
+          { "Sniper", new[] { 217125, 132851, 79773, 61758} },
+          { "DMR", new[] { 318379, 194458, 104140, 90106 } }
+        };
+
+        foreach (var (name, values) in containers)
+        {
+            double LL4 = ((values[0] * .60) + (values[1] * .30) + (values[2] * .075) + (values[3] * .025));
+            double LL3 = ((values[0] * .10) + (values[1] * .60) + (values[2] * .25) + (values[3] * .05));
+            double LL2 = (values[1] * .10) + (values[2] * .60) + (values[3] * .30);
+            double LL1 = (values[2] * .40) + (values[3] * .60);
+            gamblerData.logger.Success($"\n{name}:");
+            gamblerData.logger.Success($"LL4: = {LL4}");
+            gamblerData.logger.Success($"LL3: = {LL3}");
+            gamblerData.logger.Success($"LL2: = {LL2}");
+            gamblerData.logger.Success($"LL1: = {LL1}");
+            
+        }
+        gamblerData.logger.Success($"\n");
+
+        //Wallet Prices
+        var euroPrice = (10000 * 0.015) + (5000 * 0.035) + (2500 * 0.05) + (1000 * .10) + (500 * .15) + (250 * .25) + (100 * .25) + (50 * .15);
+        gamblerData.logger.Success($"Euro wallet price = {euroPrice}");
+
+        var roublePrice = (2000000 * 0.025) + (1000000 * 0.050) + (500000 * 0.075) + (250000 * .10) + (100000 * .25) + (50000 * .25) + (25000 * .15) + (10000 * .10);
+        gamblerData.logger.Success($"Rouble wallet price = {roublePrice}");
+
+
+
     }
 
 }

@@ -45,13 +45,14 @@ public class Gamble(GamblerData gamblerData, string containerName)
         if (rewardIndex == -1) return;
         var reward = GetReward(rewardIndex);
         MongoId newItemId = new(); 
+        string[] cursedLootBox = ["gambling_cursed_loadout_mystery_box", "gambling_cursed_weapon_mystery_box"];
 
         if (reward is null)
         {
             //_gamblerData.logger.Error($"[Gambler Trader] OpenReward() No valid reward found for index '{rewardIndex}'");
             return;
         }
-        if (containerProps.RewardType == "Preset" && containerName == "gambling_weapon_mystery_box" && _gamblerData.orginalContainerName == "gambling_cursed_loadout_mystery_box")
+        if (containerProps.RewardType == "Preset" && containerName == "gambling_weapon_mystery_box" && cursedLootBox.Contains(_gamblerData.orginalContainerName))
         {
             reward = GetReward(4); // meme weapon index
             var preset = presetCreator.CreatePreset(reward, containerName, 4);
@@ -170,12 +171,19 @@ public class Gamble(GamblerData gamblerData, string containerName)
         var loadoutMap = new Dictionary<string, MongoId>
         {
             {"gambling_assault_rifle_loadout_mystery_box", "5447b5f14bdc2d61278b4567"},
+            {"gambling_ar_weapon_mystery_box", "5447b5f14bdc2d61278b4567"},
             {"gambling_smg_loadout_mystery_box", "5447b5e04bdc2d62278b4567"},
+            {"gambling_smg_weapon_mystery_box", "5447b5e04bdc2d62278b4567"},
             {"gambling_dmr_loadout_mystery_box", "5447b6194bdc2d67278b4567"},
+            {"gambling_dmr_weapon_mystery_box", "5447b6194bdc2d67278b4567"},
             {"gambling_pistol_loadout_mystery_box", "5447b5cf4bdc2d65278b4567"},
+            {"gambling_pistol_weapon_mystery_box", "5447b5cf4bdc2d65278b4567"},
             {"gambling_shotgun_loadout_mystery_box", "5447b6094bdc2dc3278b4567"},
+            {"gambling_shotgun_weapon_mystery_box", "5447b6094bdc2dc3278b4567"},
             {"gambling_lmg_loadout_mystery_box", "5447bed64bdc2d97278b4568"},
+            {"gambling_lmg_weapon_mystery_box", "5447bed64bdc2d97278b4568"},
             {"gambling_sniper_loadout_mystery_box", "5447b6254bdc2dc3278b4568"},
+            {"gambling_sniper_weapon_mystery_box", "5447b6254bdc2dc3278b4568"},
             // need to handle cursed loadouts...
         };
         string originalContainerName = _gamblerData.orginalContainerName;

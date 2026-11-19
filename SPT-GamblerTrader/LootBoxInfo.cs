@@ -29,18 +29,13 @@ public class LootBoxInfo
             foreach (var container in Items.Values)
             {
                 string current = container.desc;
-                // Skip if no description or empty
                 if (string.IsNullOrEmpty(current)) continue;
                 if (!config.Items.ContainsKey(container._name)) continue;
 
                 var itemConfig = config.Items[container._name];
 
-                // Safety check - skip if odds is null or empty (just keep original description)
-                if (itemConfig.odds == null || itemConfig.odds.Count == 0)
-                {
-                    //gamblerData.logger.Debug($"Item '{container._name}' has no odds configured, keeping original description");
-                    continue; // Skip replacement but don't crash
-                }
+                // skip if odds are null or empty 
+                if (itemConfig.odds == null || itemConfig.odds.Count == 0) continue;
 
                 bool isProgressive = itemConfig.progressive;
 

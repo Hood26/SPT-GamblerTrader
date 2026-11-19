@@ -420,8 +420,16 @@ public class Loadout(GamblerData gamblerData, Gamble gamble)
 
     private void AddItemToRig(MongoId vestTpl, MongoId vestId, int vestIndex, MongoId newItemTpl)
     {
+        //gamblerData.logger.Info($"AddItemToRig()... vestTpl = {vestTpl} vestIndex = {vestIndex} newItemTpl = {newItemTpl}");
         int currentSlotId = StorageItemIndex(newItemTpl, vestTpl);
         string slot = util.SetSlotId(vestTpl, currentSlotId + 1);
+        if(currentSlotId >= vestStorageFilledSlots.Length)
+        {
+            //gamblerData.logger.Error($"vestStorrageFilledSlots index out of bounds... for vestTpl = {vestTpl} vestIndex = {vestIndex} newItemTpl = {newItemTpl}");
+            return; // index is out of bounds. Temporary fix for crashes will have to investigate issue...
+            // this probably doesn't even work so fix needed in future for whatever combinations still crash during unboxing.
+            // chances are very low but possible
+        }
         vestStorageFilledSlots[currentSlotId] = 1;
         MongoId newItemId = new();
         int amountGenerated = 1;

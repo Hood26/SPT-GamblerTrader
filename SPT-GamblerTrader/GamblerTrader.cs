@@ -33,10 +33,8 @@ public class GamblerTrader(
     ItemHelper itemHelper,
     InventoryHelper inventoryHelper,
     TemplateTable templateTable,
-    //DatabaseServer db,
     TraderConfig traderConfig,
     TradersTable traderTable,
-    //DatabaseService ds,
     ImageRouter imageRouter,
     RagfairConfig ragfairConfig,
     TimeUtil timeUtil,
@@ -89,7 +87,7 @@ public class GamblerTrader(
                 }
             }
         }
-        logger.Success("[Gambler Trader] Loaded Successfully! Happy Gambling :)");
+        logger.Success("[Gambler Trader] Loaded Successfully!");
 
         return Task.CompletedTask;
     }
