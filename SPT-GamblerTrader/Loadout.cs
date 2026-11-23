@@ -142,20 +142,21 @@ public class Loadout(GamblerData gamblerData, Gamble gamble)
         }
 
         // Add Grenades to rig
+        List<MongoId> badRigs = ["628cd624459354321c4b7fa2"]; // Tasmanian Tiger SK plate carrier (MultiCam Black)
         gamble.containerName = "gambling_loadout_grenade";
         var grenadeReward = gamble.GetReward(rewardIndex);
         if (grenadeReward is not null)
         {
             AddItemToRig(vestTpl, vestId, vestIndex, grenadeReward.Item);
             var extraGrenadeRoll = gamble.RandomRoll();
-            if (rewardIndex == 2)
+            if (rewardIndex == 2 && !badRigs.Contains(vestTpl))
             {
                 if (extraGrenadeRoll > 50)
                 {
                     AddItemToRig(vestTpl, vestId, vestIndex, grenadeReward.Item);
                 }
             }
-            else if (rewardIndex == 3)
+            else if (rewardIndex == 3 && !badRigs.Contains(vestTpl))
             {
                 if (extraGrenadeRoll > 25)
                 {
@@ -403,6 +404,7 @@ public class Loadout(GamblerData gamblerData, Gamble gamble)
                 return i;
             }
         }
+        //gamblerData.logger.Error("StorageItemIndex returned -1!!!");
         return -1;
     }
 
@@ -420,8 +422,9 @@ public class Loadout(GamblerData gamblerData, Gamble gamble)
 
     private void AddItemToRig(MongoId vestTpl, MongoId vestId, int vestIndex, MongoId newItemTpl)
     {
-        //gamblerData.logger.Info($"AddItemToRig()... vestTpl = {vestTpl} vestIndex = {vestIndex} newItemTpl = {newItemTpl}");
+        //gamblerData.logger.Info($"AddItemToRig() vestTpl = {vestTpl} vestIndex = {vestIndex} newItemTpl = {newItemTpl}");
         int currentSlotId = StorageItemIndex(newItemTpl, vestTpl);
+        if (currentSlotId == -1) return;
         string slot = util.SetSlotId(vestTpl, currentSlotId + 1);
         if(currentSlotId >= vestStorageFilledSlots.Length)
         {
@@ -440,8 +443,11 @@ public class Loadout(GamblerData gamblerData, Gamble gamble)
 
     private void AddMagazineToRig(MongoId vestTpl, MongoId vestId, int vestIndex, MongoId ammoTpl, MongoId magazineTpl, int magazineCapacity)
     {
+        //gamblerData.logger.Info($"AddItemToRig() vestTpl = {vestTpl} vestIndex = {vestIndex} magazineTple = {magazineTpl} ammoTpl = {ammoTpl}");
         int currentSlotId = StorageItemIndex(magazineTpl, vestTpl);
+        if (currentSlotId == -1) return;
         string slot = util.SetSlotId(vestTpl, currentSlotId + 1);
+        //gamblerData.logger.Info($"AddItemToRig() currentSlotId = {currentSlotId}");
         vestStorageFilledSlots[currentSlotId] = 1;
         MongoId magazineId = new(), ammoId = new();
         int amountGenerated = 1;

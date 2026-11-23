@@ -21,7 +21,6 @@ using SPTarkov.Server.Core.Models.Spt.Tables;
 using HoodsEnergyDrinks_CSharp;
 using SPTarkov.Server.Core.Helpers.Profile;
 using SPTarkov.Server.Core.Helpers.Items;
-
 namespace SPT_GamblerTrader_CSharp;
 
 
@@ -49,7 +48,7 @@ public class GamblerTrader(
 
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
-        new OpenRandomLootContainerPatch().Enable();
+        new GamblerOpenRandomLootContainerPatch().Enable();
         new LevelUpPatch().Enable();
         var pathToMod = modHelper.GetAbsolutePathToModFolder(Assembly.GetExecutingAssembly());
         var configPath = System.IO.Path.GetFullPath(System.IO.Path.Combine(pathToMod, "config"));
@@ -217,7 +216,7 @@ public class GamblerTrader(
     }
 
     [Injectable(TypePriority = OnLoadOrder.Preload)]
-    public class OpenRandomLootContainerPatch : AbstractPatch
+    public class GamblerOpenRandomLootContainerPatch : AbstractPatch
     {
         protected override MethodBase? GetTargetMethod()
         {
@@ -235,25 +234,20 @@ public class GamblerTrader(
 
         [PatchPrefix]
         public static bool Prefix(
-            InventoryController __instance,
             PmcData pmcData,
             OpenRandomLootContainerRequestData request,
             MongoId sessionId,
             ItemEventRouterResponse output
-            //ItemHelper itemHelper,
-            //InventoryHelper inventoryHelper,
-            //NotificationSendHelper notificationSendHelper
         )
         {
             var logger = gamblerData.logger;
             var itemHelper = gamblerData.itemHelper;
             var inventoryHelper = gamblerData.inventoryHelper;
-            //var notificationSendHelper = ServiceLocator.ServiceProvider.GetService<NotificationSendHelper>();
-            var openedItem = pmcData.Inventory.Items.Find(x => x.Id == request.Item);
+            var openedItem = pmcData.Inventory.Items.FirstOrDefault(x => x.Id == request.Item);
+            // Error handling if another prefix patch handled the container already
+            if (openedItem is null) return true;
             var containerDetails = itemHelper.GetItem(openedItem.Template);
             var isGamblingContainer = containerDetails.Value.Properties.Name;
-
-            //logger.Success("[Gambler Trader] OpenRandomLootContainer intercepted by Gambler Trader");
             if (isGamblingContainer.Contains("gambling_"))
             {
                 AddItemsDirectRequest newItemsRequest = new()
