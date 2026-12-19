@@ -1,4 +1,4 @@
-using SPT_GamblerTrader_CSharp;
+namespace SPT_GamblerTrader_CSharp;
 using SPTarkov.Common.Models.Logging;
 using SPTarkov.Server.Core.Models.Common;
 using SPTarkov.Server.Core.Models.Eft.Common.Tables;

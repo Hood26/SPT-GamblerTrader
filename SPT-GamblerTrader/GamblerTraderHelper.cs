@@ -1,8 +1,6 @@
-using SPT_GamblerTrader_CSharp;
+namespace SPT_GamblerTrader_CSharp;
 using SPTarkov.Server.Core.Models.Common;
 using SPTarkov.Server.Core.Models.Enums;
-
-namespace HoodsEnergyDrinks_CSharp;
 
 class GamblerTraderHelper(GamblerData gamblerData)
 {

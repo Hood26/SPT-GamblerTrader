@@ -5,7 +5,10 @@ using SPTarkov.Server.Core.Helpers.Server;
 using SPTarkov.Server.Core.Models.Common;
 using SPTarkov.Server.Core.Models.Eft.Profile;
 using SPTarkov.Server.Core.Models.Spt.Tables;
-
+using SPTarkov.Server.Core.Services.Commerce;
+using SPTarkov.Server.Core.Services.Locales;
+using SPTarkov.Server.Core.Services.Modding;
+using SPTarkov.Server.Core.Utils;
 namespace SPT_GamblerTrader_CSharp;
 
 public class GamblerData(
@@ -13,8 +16,6 @@ public class GamblerData(
     ProfileHelper profileHelper,
     ItemHelper itemHelper,
     InventoryHelper inventoryHelper,
-    //DatabaseServer db, 
-    //DatabaseService ds,
     TemplateTable templateTable,
     TradersTable traderTable,
     FluentTraderAssortCreator assortCreator, 
@@ -23,7 +24,11 @@ public class GamblerData(
     LootBoxData lootBoxData, 
     WeaponMods weaponModData,
     ISptLogger<GamblerTrader> logger,
-    MongoId traderId
+    MongoId traderId,
+    MailSendService mailSendService,
+    HttpResponseUtil httpResponseUtil,
+    ServerLocalisationService serverLocalisationService,
+    ProfileDataService profileDataService
     )
 {
     //public PmcData? pmcData;
@@ -43,6 +48,10 @@ public class GamblerData(
     public readonly WeaponMods weaponModData = weaponModData;
     public readonly ISptLogger<GamblerTrader> logger = logger;
     public readonly MongoId traderId = traderId;
-    public string? orginalContainerName = null;
+    public readonly MailSendService mailSendService = mailSendService;
+    public readonly HttpResponseUtil httpResponseUtil = httpResponseUtil;
+    public readonly ServerLocalisationService serverLocalisationService = serverLocalisationService;
+    public readonly ProfileDataService profileDataService = profileDataService;
+    public string? originalContainerName = null;
     public Price? price = null;
 }

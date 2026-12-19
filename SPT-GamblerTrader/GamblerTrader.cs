@@ -1,4 +1,4 @@
-﻿using System.Reflection;
+using System.Reflection;
 using SPTarkov.DI.Annotations;
 using SPTarkov.Server.Core.Controllers;
 using SPTarkov.Server.Core.DI;
@@ -16,11 +16,15 @@ using SPTarkov.Server.Core.Helpers.Traders;
 using SPTarkov.Reflection.Patching;
 using SPTarkov.Common.Models.Logging;
 using SPTarkov.Server.Core.Helpers.Server;
+using SPTarkov.Server.Core.Services.Modding;
 using SPTarkov.Server.Core.Services.Modding.Custom;
 using SPTarkov.Server.Core.Models.Spt.Tables;
 using HoodsEnergyDrinks_CSharp;
 using SPTarkov.Server.Core.Helpers.Profile;
 using SPTarkov.Server.Core.Helpers.Items;
+using SPTarkov.Server.Core.Services.Commerce;
+using SPTarkov.Server.Core.Services.Locales;
+using SPTarkov.Server.Core.Models.Enums;
 namespace SPT_GamblerTrader_CSharp;
 
 
@@ -40,13 +44,17 @@ public class GamblerTrader(
     ICloner cloner,
     FluentTraderAssortCreator assortCreator,
     AddCustomTraderHelper addCustomTraderHelper,
-    CustomItemService customItemService
+    CustomItemService customItemService,
+    MailSendService mailSendService,
+    HttpResponseUtil httpResponseUtil,
+    ServerLocalisationService serverLocalisationService,
+    ProfileDataService profileDataService
 ) : IOnLoad
 {
 
     private static GamblerData? gamblerData;
 
-    public Task OnLoadAsync(CancellationToken cancellationToken)
+    public async Task OnLoadAsync(CancellationToken cancellationToken)
     {
         new GamblerOpenRandomLootContainerPatch().Enable();
         new LevelUpPatch().Enable();
@@ -64,7 +72,7 @@ public class GamblerTrader(
         ragfairConfig.Traders.TryAdd(traderBase.Id, true);
         addCustomTraderHelper.AddTraderWithEmptyAssortToDb(traderBase);
         addCustomTraderHelper.AddTraderToLocales(traderBase, "Gambler", "Welcome warrior! I have many loot boxes for sale if you wish to try your luck.");
-        GamblerTrader.gamblerData = new GamblerData(modHelper, profileHelper, itemHelper, inventoryHelper, templateTable, traderTable, assortCreator, config, lootBoxInfo, lootBoxData, weaponModData, logger, traderBase.Id);
+        GamblerTrader.gamblerData = new GamblerData(modHelper, profileHelper, itemHelper, inventoryHelper, templateTable, traderTable, assortCreator, config, lootBoxInfo, lootBoxData, weaponModData, logger, traderBase.Id, mailSendService, httpResponseUtil, serverLocalisationService, profileDataService);
         lootBoxInfo.DescEvaluation(config, gamblerData);
         var itemCreator = new ItemCreator(gamblerData);
         itemCreator.BuildItems(customItemService);
@@ -86,9 +94,76 @@ public class GamblerTrader(
                 }
             }
         }
-        logger.Success("[Gambler Trader] Loaded Successfully!");
+        await SendDailyFreeLoadoutAsync(cancellationToken);
 
-        return Task.CompletedTask;
+        logger.Success("[Gambler Trader] Loaded Successfully!");
+    }
+
+    // Sends the player a free gambling_loadout_mystery_box via mail once every 24 hours.
+    // The last-send timestamp is stored per-profile through ProfileDataService.
+    private async Task SendDailyFreeLoadoutAsync(CancellationToken cancellationToken)
+    {
+        var data = gamblerData;
+        if (data is null) return;
+
+        try
+        {
+            var profiles = data.profileHelper.GetProfiles();
+            if (profiles.Count == 0)
+            {
+                data.logger.Info("[Gambler Trader] No profiles found on file; skipping daily free loadout.");
+                return;
+            }
+
+            const string dailyLoadoutKey = "HoodsGamblerTrader_daily_loadout";
+            const long oneDayInSeconds = 24L * 60 * 60;
+            var now = DateTimeOffset.UtcNow.ToUnixTimeSeconds();
+
+            foreach (var (profileId, _) in profiles)
+            {
+                var lastSent = 0L;
+                if (data.profileDataService.ProfileDataExists(profileId.ToString(), dailyLoadoutKey))
+                {
+                    lastSent = await data.profileDataService.GetProfileDataAsync<long>(profileId, dailyLoadoutKey, cancellationToken);
+                }
+
+                if (now - lastSent < oneDayInSeconds)
+                {
+                    continue;
+                }
+
+                var boxTemplate = data.lootBoxInfo.Items["gambling_loadout_mystery_box"]._id;
+                var dailyLoadoutBox = new Item
+                {
+                    Template = boxTemplate,
+                    Id = new MongoId(),
+                    ParentId = "hideout",
+                    SlotId = "hideout",
+                    Upd = new() { StackObjectsCount = 1 }
+                };
+
+                var message = "Warrior! Here's your free daily loadout - on the house. Try your luck!";
+
+                data.mailSendService.SendDirectNpcMessageToPlayer(
+                    profileId,
+                    data.traderId.ToString(),
+                    MessageType.NpcTraderMessage,
+                    message,
+                    new List<Item> { dailyLoadoutBox },
+                    null,
+                    null,
+                    null
+                );
+
+                await data.profileDataService.SaveProfileDataAsync(profileId, dailyLoadoutKey, now, cancellationToken);
+
+                data.logger.Success($"[Gambler Trader] Sent daily free loadout to profile {profileId}.");
+            }
+        }
+        catch (Exception ex)
+        {
+            data.logger.Error($"[Gambler Trader] Daily free loadout failed: {ex.Message}");
+        }
     }
 
     [Injectable(TypePriority = -1)]
@@ -271,11 +346,23 @@ public class GamblerTrader(
                     {
                         inventoryHelper.RemoveItem(pmcData, request.Item, sessionId, output);
                         inventoryHelper.AddItemsToStash(sessionId, newItemsRequest, pmcData, output);
+                        /* // How to send messages from trader to player
+                        gamblerData.mailSendService.SendDirectNpcMessageToPlayer(
+                            sessionId,
+                            gamblerData.traderId.ToString(),
+                            MessageType.NpcTraderMessage,
+                            //gamble.manifestText,
+                            null
+                        );
+                        */
                     }
                     else
                     {
-                        //mailSendService.SendSystemMessageToPlayer(sessionId, "Inventory Is Full!", null, null);
-                        logger.Error("[Gambler Trader] Cannot Open Container! Inventory Is Full!");
+                        gamblerData.httpResponseUtil.AppendErrorToOutput(
+                            output,
+                            gamblerData.serverLocalisationService.GetText("inventory-no_stash_space"),
+                            BackendErrorCodes.NotEnoughSpace
+                        );
                     }
                 }
                 else // reward was nothing
@@ -284,7 +371,7 @@ public class GamblerTrader(
                 }
                 //gamblerData.logger.Success($"LoyaltyLvl = {gamblerData.loyaltyLevel}");
                 // reset to its null state for next loadout generation
-                gamblerData.orginalContainerName = null;
+                gamblerData.originalContainerName = null;
                 return false;
             }
             // run original OpenRandomLootContainer
