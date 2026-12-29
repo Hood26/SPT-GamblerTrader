@@ -2271,10 +2271,10 @@
           "Late Game Loadout": 10.0
         },
         {
-          "Scav Loadout": 2.5,
-          "Early Game Loadout": 7.5,
+          "Scav Loadout": 0,
+          "Early Game Loadout": 0,
           "Mid Game Loadout": 30.0,
-          "Late Game Loadout": 60.0
+          "Late Game Loadout": 70.0
         }
       ]
     },
@@ -2312,10 +2312,10 @@
           "Late Game Loadout": 10.0
         },
         {
-          "Scav Loadout": 2.5,
-          "Early Game Loadout": 7.5,
+          "Scav Loadout": 0,
+          "Early Game Loadout": 0,
           "Mid Game Loadout": 30.0,
-          "Late Game Loadout": 60.0
+          "Late Game Loadout": 70.0
         }
       ]
     },
@@ -2353,10 +2353,10 @@
           "Late Game Loadout": 10.0
         },
         {
-          "Scav Loadout": 2.5,
-          "Early Game Loadout": 7.5,
+          "Scav Loadout": 0,
+          "Early Game Loadout": 0,
           "Mid Game Loadout": 30.0,
-          "Late Game Loadout": 60.0
+          "Late Game Loadout": 70.0
         }
       ]
     },
@@ -2394,10 +2394,10 @@
           "Late Game Loadout": 10.0
         },
         {
-          "Scav Loadout": 2.5,
-          "Early Game Loadout": 7.5,
+          "Scav Loadout": 0,
+          "Early Game Loadout": 0,
           "Mid Game Loadout": 30.0,
-          "Late Game Loadout": 60.0
+          "Late Game Loadout": 70.0
         }
       ]
     },
@@ -2435,10 +2435,10 @@
           "Late Game Loadout": 10.0
         },
         {
-          "Scav Loadout": 2.5,
-          "Early Game Loadout": 7.5,
+          "Scav Loadout": 0,
+          "Early Game Loadout": 0,
           "Mid Game Loadout": 30.0,
-          "Late Game Loadout": 60.0
+          "Late Game Loadout": 70.0
         }
       ]
     },
@@ -2476,10 +2476,10 @@
           "Late Game Loadout": 10.0
         },
         {
-          "Scav Loadout": 2.5,
-          "Early Game Loadout": 7.5,
+          "Scav Loadout": 0,
+          "Early Game Loadout": 0,
           "Mid Game Loadout": 30.0,
-          "Late Game Loadout": 60.0
+          "Late Game Loadout": 70.0
         }
       ]
     },

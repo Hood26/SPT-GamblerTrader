@@ -70,7 +70,7 @@ public class GamblerTrader(
         addCustomTraderHelper.SetTraderUpdateTime(traderConfig, traderBase, config.trader_update_min_time, config.trader_update_max_time);
         ragfairConfig.Traders.TryAdd(traderBase.Id, true);
         addCustomTraderHelper.AddTraderWithEmptyAssortToDb(traderBase);
-        addCustomTraderHelper.AddTraderToLocales(traderBase, "Gambler", "Welcome warrior! I have many loot boxes for sale if you wish to try your luck.");
+        addCustomTraderHelper.AddTraderToLocales(traderBase, "Gambler", "Welcome warrior! I have many mystery boxes for sale if you wish to try your luck.");
         GamblerTrader.gamblerData = new GamblerData(modHelper, profileHelper, itemHelper, inventoryHelper, templateTable, traderTable, assortCreator, config, lootBoxInfo, lootBoxData, weaponModData, logger, traderBase.Id, mailSendService, httpResponseUtil, serverLocalisationService, profileDataService);
         lootBoxInfo.DescEvaluation(config, gamblerData);
         var itemCreator = new ItemCreator(gamblerData);
@@ -93,13 +93,14 @@ public class GamblerTrader(
                 }
             }
         }
-        await SendDailyFreeLoadoutAsync(cancellationToken);
+        //await SendDailyFreeLoadoutAsync(cancellationToken);
 
         logger.Success("[Gambler Trader] Loaded Successfully!");
     }
 
     // Sends the player a free gambling_loadout_mystery_box via mail once every 24 hours.
     // The last-send timestamp is stored per-profile through ProfileDataService.
+    /*
     private async Task SendDailyFreeLoadoutAsync(CancellationToken cancellationToken)
     {
         var data = gamblerData;
@@ -164,6 +165,7 @@ public class GamblerTrader(
             data.logger.Error($"[Gambler Trader] Daily free loadout failed: {ex.Message}");
         }
     }
+    */
 
     [Injectable(TypePriority = -1)]
     public class GetSessionIdRouter : StaticRouter

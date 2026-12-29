@@ -60,10 +60,14 @@ public class Gamble(GamblerData gamblerData, string containerName)
         }
         else if (containerProps.RewardType == "Preset")
         {
+            //_gamblerData.logger.Info($"!!!container Name = {containerName}");
             // reward is a deterministic weapon that is that wrong type
-            while (IsWrongDeterministicLoadoutWeapon(reward))
+            if(containerName == "gambling_weapon_mystery_box")
             {
-                reward = GetReward(rewardIndex);
+                while (IsWrongDeterministicLoadoutWeapon(reward))
+                {
+                    reward = GetReward(rewardIndex);
+                }
             }
             var preset = presetCreator.CreatePreset(reward, containerName, rewardIndex);
             itemsWithModsToAdd.Add(preset);
@@ -180,8 +184,8 @@ public class Gamble(GamblerData gamblerData, string containerName)
             {"gambling_pistol_weapon_mystery_box", "5447b5cf4bdc2d65278b4567"},
             {"gambling_shotgun_loadout_mystery_box", "5447b6094bdc2dc3278b4567"},
             {"gambling_shotgun_weapon_mystery_box", "5447b6094bdc2dc3278b4567"},
-            {"gambling_lmg_loadout_mystery_box", "5447bed64bdc2d97278b4568"},
-            {"gambling_lmg_weapon_mystery_box", "5447bed64bdc2d97278b4568"},
+            {"gambling_lmg_loadout_mystery_box", "6ae86460b0675a875c08632d"},
+            {"gambling_lmg_weapon_mystery_box", "6ae86460b0675a875c08632d"},
             {"gambling_sniper_loadout_mystery_box", "5447b6254bdc2dc3278b4568"},
             {"gambling_sniper_weapon_mystery_box", "5447b6254bdc2dc3278b4568"},
             // need to handle cursed loadouts...
@@ -189,30 +193,22 @@ public class Gamble(GamblerData gamblerData, string containerName)
         string originalContainerName = _gamblerData.originalContainerName;
         if(!loadoutMap.ContainsKey(originalContainerName))
         {
-            //_gamblerData.logger.Error($"Container is not the correct container = {originalContainerName}");
             return false;
         }
-
         var build = reward.Items;
         var baseTpl = build[0]._tpl;
-        if(!IsWeapon(baseTpl))
-        {
-            //_gamblerData.logger.Error($"Is not a weapon");
-            return false;
-        }
-
+        
         if (loadoutMap.TryGetValue(originalContainerName, out MongoId correctWeaponType))
         {
             var currentWeaponType = GetWeaponType(baseTpl);
-            //_gamblerData.logger.Success($"currentWeaponType = {currentWeaponType} correctWeaponType = {correctWeaponType}");
             if (currentWeaponType != correctWeaponType)
             {
-                //_gamblerData.logger.Error($"Is Correct Weapon Type for {originalContainerName}");
+                //_gamblerData.logger.Error($"Wrong Weapon Type for {originalContainerName}");
                 //_gamblerData.logger.Error($"returning true...\n\n");
                 return true;
             }
         }
-        //_gamblerData.logger.Error($"Is Wrong Weapon Type for {originalContainerName}");
+        //_gamblerData.logger.Success($"Is Correct Weapon Type for {originalContainerName}");
         return false;
     }
 
@@ -233,6 +229,7 @@ public class Gamble(GamblerData gamblerData, string containerName)
     {
         var templateTable = _gamblerData.templateTable;
         var item = templateTable.Items[tpl];
+        //_gamblerData.logger.Info($"GetWeaponType() weaponType = {item.Parent}");
         return item.Parent;
     }
 

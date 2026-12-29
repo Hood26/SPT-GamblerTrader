@@ -190,6 +190,8 @@ public class PresetCreator(GamblerData gamblerData)
             "5a78830bc5856700137e4c90", // M870 12ga 7-shell magazine
             "5a7882dcc5856700177af662", // M870 12ga 4-shell magazine cap
             "5a78832ec5856700155a6ca3", // M870 M870 12ga 10-shell magazine
+            "619f54a1d25cbd424731fb99", // Chiappa Rhino .357 6-round cylinder
+            "624c3074dbbd335e8e6becf3", // Chiappa Rhino 9x19 6-round cylinder
         ];
 
         if(badMagazines.Contains(magazineTpl)) return true;
@@ -228,7 +230,8 @@ public class PresetCreator(GamblerData gamblerData)
             {"Caliber20g", "20/70"},
             {"Caliber23x75", "23x75"},
             {"Caliber127x33", ".50_Action"},
-            {"Caliber93x64", "9.3x64"}
+            {"Caliber93x64", "9.3x64"},
+            {"Caliber127x99", ".50_BMG"}
         };
 
         calibers.TryGetValue(currentCaliber, out string? value);
