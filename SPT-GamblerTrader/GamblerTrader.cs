@@ -19,7 +19,6 @@ using SPTarkov.Server.Core.Helpers.Server;
 using SPTarkov.Server.Core.Services.Modding;
 using SPTarkov.Server.Core.Services.Modding.Custom;
 using SPTarkov.Server.Core.Models.Spt.Tables;
-using HoodsEnergyDrinks_CSharp;
 using SPTarkov.Server.Core.Helpers.Profile;
 using SPTarkov.Server.Core.Helpers.Items;
 using SPTarkov.Server.Core.Services.Commerce;
@@ -281,7 +280,7 @@ public class GamblerTrader(
         var standing = gamblerTrader.Standing;
         // Handles developer character creation
         //if(loyaltyLevel == 1 && standing == 6)
-        if(standing == 6)
+        if(standing == 8.00)
         {
             //gamblerData.logger.Success($"GetLoyaltyLevel() Returning 4 for dev character");
             return 4;

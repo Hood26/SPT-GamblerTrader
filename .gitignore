@@ -1,0 +1,19 @@
+# Ignore specific files
+.env
+secrets.json
+
+# Ignore all files with a specific extension
+*.log
+*.tmp
+
+# Ignore entire folders (include a trailing slash)
+node_modules/
+dist/
+.vscode/
+
+# Ignore OS-generated files
+.DS_Store
+Thumbs.db
+
+bin/
+obj/

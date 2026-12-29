@@ -30,7 +30,7 @@ public class Loadout(GamblerData gamblerData, Gamble gamble)
         for (int i = 0; i < amountOfRewardContainers; i++)
         {
             // Handles premium loadout. Randomized between Mid Game & Late Game each piece of loadout generation
-            if(gamblerData.orginalContainerName == "gambling_premium_loadout_mystery_box")
+            if(gamblerData.originalContainerName == "gambling_premium_loadout_mystery_box")
             {
                 //gamblerData.logger.Success("Premium loadout detected! randomizing index per item...");
                 rewardIndex = RandomPremiumRewardIndex();
@@ -181,105 +181,105 @@ public class Loadout(GamblerData gamblerData, Gamble gamble)
             int bandageChance = Random.Shared.Next(2);
             gamble.containerName = "gambling_loadout_heavy_bandage";
             var heavyBleedReward = gamble.GetReward(rewardIndex);
-            AddItemToBackpack(heavyBleedReward.Item, backpackTpl, backpackId, 0, 0, "Horizontal");
+            AddItemToBackpack(heavyBleedReward.Item, backpackTpl, backpackId, 0, 0, ItemRotation.Horizontal);
             if (bandageChance == 0)
             {
-                AddItemToBackpack(heavyBleedReward.Item, backpackTpl, backpackId, 0, 1, "Horizontal");
+                AddItemToBackpack(heavyBleedReward.Item, backpackTpl, backpackId, 0, 1, ItemRotation.Horizontal);
             }
 
             gamble.containerName = "gambling_loadout_light_bandage";
             var lightBleedReward = gamble.GetReward(rewardIndex);
-            AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 1, 0, "Horizontal");
+            AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 1, 0, ItemRotation.Horizontal);
             if (bandageChance == 0) // Army bandage
             {
-                AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 0, 1, "Horizontal");
+                AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 0, 1, ItemRotation.Horizontal);
             }
 
             gamble.containerName = "gambling_loadout_splint";
             var splingReward = gamble.GetReward(rewardIndex);
-            AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 1, 1, "Horizontal");
+            AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 1, 1, ItemRotation.Horizontal);
 
             gamble.containerName = "gambling_loadout_healing";
             var healingReward = gamble.GetReward(rewardIndex);
-            string healingRotation = "Horizontal";
+            ItemRotation healingRotation = ItemRotation.Horizontal;
             if (healingReward.Item == "590c661e86f7741e566b646a") // Car first aid kit
             {
-                healingRotation = "Vertical";
+                healingRotation = ItemRotation.Vertical;
             }
             AddItemToBackpack(healingReward.Item, backpackTpl, backpackId, 2, 0, healingRotation);
             if (healingReward.Item == "5755356824597772cb798962") // AI-2 medkit
             {
-                AddItemToBackpack(healingReward.Item, backpackTpl, backpackId, 2, 1, "Horizontal");
+                AddItemToBackpack(healingReward.Item, backpackTpl, backpackId, 2, 1, ItemRotation.Horizontal);
             }
         }
         else if (backpackTpl == vkbpBackpack)
         {
             gamble.containerName = "gambling_loadout_heavy_bandage";
             var heavyBleedReward = gamble.GetReward(rewardIndex);
-            AddItemToBackpack(heavyBleedReward.Item, backpackTpl, backpackId, 0, 0, "Horizontal");
+            AddItemToBackpack(heavyBleedReward.Item, backpackTpl, backpackId, 0, 0, ItemRotation.Horizontal);
             if (heavyBleedReward.Item != "5e8488fa988a8701445df1e4") // CALOK-B
             {
-                AddItemToBackpack(heavyBleedReward.Item, backpackTpl, backpackId, 0, 1, "Horizontal");
+                AddItemToBackpack(heavyBleedReward.Item, backpackTpl, backpackId, 0, 1, ItemRotation.Horizontal);
             }
 
             gamble.containerName = "gambling_loadout_light_bandage";
             var lightBleedReward = gamble.GetReward(rewardIndex);
-            AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 1, 0, "Horizontal");
+            AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 1, 0, ItemRotation.Horizontal);
             if (lightBleedReward.Item != "5751a25924597722c463c472") // Army bandage
             {
-                AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 1, 1, "Horizontal");
+                AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 1, 1, ItemRotation.Horizontal);
             }
 
             gamble.containerName = "gambling_loadout_healing";
             var healingReward = gamble.GetReward(rewardIndex);
-            string healingRotation = "Horizontal";
+            ItemRotation healingRotation = ItemRotation.Horizontal;
             if (healingReward.Item == "590c661e86f7741e566b646a") // Car first aid kit
             {
-                healingRotation = "Vertical";
+                healingRotation = ItemRotation.Vertical;
             }
             AddItemToBackpack(healingReward.Item, backpackTpl, backpackId, 2, 0, healingRotation);
             if (healingReward.Item == "5755356824597772cb798962") // AI-2 medkit
             {
-                AddItemToBackpack(healingReward.Item, backpackTpl, backpackId, 2, 1, "Horizontal");
+                AddItemToBackpack(healingReward.Item, backpackTpl, backpackId, 2, 1, ItemRotation.Horizontal);
             }
 
             gamble.containerName = "gambling_loadout_splint";
             var splingReward = gamble.GetReward(rewardIndex);
-            AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 3, 0, "Horizontal");
-            AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 3, 1, "Horizontal");
+            AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 3, 0, ItemRotation.Horizontal);
+            AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 3, 1, ItemRotation.Horizontal);
         }
         else
         {
             gamble.containerName = "gambling_loadout_heavy_bandage";
             var heavyBleedReward = gamble.GetReward(rewardIndex);
             bool heavybleadStack = false, lightbleedStack = false;
-            AddItemToBackpack(heavyBleedReward.Item, backpackTpl, backpackId, 0, 0, "Horizontal");
+            AddItemToBackpack(heavyBleedReward.Item, backpackTpl, backpackId, 0, 0, ItemRotation.Horizontal);
             if(heavyBleedReward.Item != "5e8488fa988a8701445df1e4") // CALOK-B
             {
                 heavybleadStack = true;
-                AddItemToBackpack(heavyBleedReward.Item, backpackTpl, backpackId, 0, 1, "Horizontal");
+                AddItemToBackpack(heavyBleedReward.Item, backpackTpl, backpackId, 0, 1, ItemRotation.Horizontal);
             }
 
             gamble.containerName = "gambling_loadout_light_bandage";
             var lightBleedReward = gamble.GetReward(rewardIndex);
-            AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 1, 0, "Horizontal");
+            AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 1, 0, ItemRotation.Horizontal);
             if (lightBleedReward.Item != "5751a25924597722c463c472") // Army bandage
             {
                 lightbleedStack = true;
-                AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 1, 1, "Horizontal");
+                AddItemToBackpack(lightBleedReward.Item, backpackTpl, backpackId, 1, 1, ItemRotation.Horizontal);
             }
 
             gamble.containerName = "gambling_loadout_healing";
             var healingReward = gamble.GetReward(rewardIndex);
-            string healingRotation = "Horizontal";
+            ItemRotation healingRotation = ItemRotation.Horizontal;
             if(healingReward.Item == "590c661e86f7741e566b646a") // Car first aid kit
             {
-            healingRotation = "Vertical"; 
+            healingRotation = ItemRotation.Vertical; 
             }
             AddItemToBackpack(healingReward.Item, backpackTpl, backpackId, 2, 0, healingRotation);
             if (healingReward.Item == "5755356824597772cb798962") // AI-2 medkit
             {
-                AddItemToBackpack(healingReward.Item, backpackTpl, backpackId, 2, 1, "Horizontal");
+                AddItemToBackpack(healingReward.Item, backpackTpl, backpackId, 2, 1, ItemRotation.Horizontal);
             }
 
             gamble.containerName = "gambling_loadout_splint";
@@ -287,13 +287,13 @@ public class Loadout(GamblerData gamblerData, Gamble gamble)
             //AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 0, 4, "Horizontal");
 
             //gamblerData.logger.Success($"heavyBleadStack = {heavybleadStack} lightBleadStack = {lightbleedStack}");
-            if(heavybleadStack) AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 0, 2, "Horizontal");
-            else AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 0, 1, "Horizontal");
+            if(heavybleadStack) AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 0, 2, ItemRotation.Horizontal);
+            else AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 0, 1, ItemRotation.Horizontal);
 
             if(heavyBleedReward.Item != "5e8488fa988a8701445df1e4") // CALOK-B
             {
-                if (lightbleedStack) AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 1, 2, "Horizontal");
-                else AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 1, 1, "Horizontal");
+                if (lightbleedStack) AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 1, 2, ItemRotation.Horizontal);
+                else AddItemToBackpack(splingReward.Item, backpackTpl, backpackId, 1, 1, ItemRotation.Horizontal);
             }
         }
         CleanLoadout();
@@ -478,7 +478,7 @@ public class Loadout(GamblerData gamblerData, Gamble gamble)
         gamble.itemsWithModsToAdd = items;
     }
 
-    private void AddItemToBackpack(MongoId tpl, string backpackTpl, string backpackId, int xLocation, int yLocation, string rotation)
+    private void AddItemToBackpack(MongoId tpl, string backpackTpl, string backpackId, int xLocation, int yLocation, ItemRotation rotation)
     {
         
 
@@ -493,7 +493,7 @@ public class Loadout(GamblerData gamblerData, Gamble gamble)
             Id = new(),
             ParentId = backpackId,
             SlotId = slotId,
-            Location = new Location
+            Location = new ItemLocation
             {
                 X = xLocation,
                 Y = yLocation,

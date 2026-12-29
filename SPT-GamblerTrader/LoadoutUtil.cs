@@ -96,6 +96,7 @@ public class LoadoutUtil(ISptLogger<GamblerTrader> logger, TemplateTable templat
         return value;
     }
 
+    /* WTT Backport not needed in 5.0
     public bool IsWttBackportCustomSlotVest(MongoId itemTpl)
     {
         MongoId[] wttItems =
@@ -118,13 +119,16 @@ public class LoadoutUtil(ISptLogger<GamblerTrader> logger, TemplateTable templat
         }
         return false;
     }
+    */
 
     public string SetSlotId(MongoId vestTpl, int slotId)
     {
+        /* WTT Backport not needed in 5.0
         if (IsWttBackportCustomSlotVest(vestTpl))
         {
             return $"GridView ({slotId})";
         }
+        */
         return slotId.ToString();
     }
 

@@ -52,7 +52,7 @@ public class Gamble(GamblerData gamblerData, string containerName)
             //_gamblerData.logger.Error($"[Gambler Trader] OpenReward() No valid reward found for index '{rewardIndex}'");
             return;
         }
-        if (containerProps.RewardType == "Preset" && containerName == "gambling_weapon_mystery_box" && cursedLootBox.Contains(_gamblerData.orginalContainerName))
+        if (containerProps.RewardType == "Preset" && containerName == "gambling_weapon_mystery_box" && cursedLootBox.Contains(_gamblerData.originalContainerName))
         {
             reward = GetReward(4); // meme weapon index
             var preset = presetCreator.CreatePreset(reward, containerName, 4);
@@ -123,9 +123,9 @@ public class Gamble(GamblerData gamblerData, string containerName)
         float roll = RandomRoll();
         //_gamblerData.logger.Success($"GetIndex() roll = {roll}");
         int loyaltyLevel = 0;
-        if(_gamblerData.orginalContainerName is null) _gamblerData.orginalContainerName = containerName;
-        var isOriginalProgressive = _gamblerData.config.Items[_gamblerData.orginalContainerName].progressive;
-        if(isOriginalProgressive && containerName == _gamblerData.orginalContainerName)
+        if(_gamblerData.originalContainerName is null) _gamblerData.originalContainerName = containerName;
+        var isOriginalProgressive = _gamblerData.config.Items[_gamblerData.originalContainerName].progressive;
+        if(isOriginalProgressive && containerName == _gamblerData.originalContainerName)
         {
             loyaltyLevel = _gamblerData.loyaltyLevel - 1;
             //_gamblerData.logger.Success($"Progressive LL = {loyaltyLevel} for container {containerName}");
@@ -186,7 +186,7 @@ public class Gamble(GamblerData gamblerData, string containerName)
             {"gambling_sniper_weapon_mystery_box", "5447b6254bdc2dc3278b4568"},
             // need to handle cursed loadouts...
         };
-        string originalContainerName = _gamblerData.orginalContainerName;
+        string originalContainerName = _gamblerData.originalContainerName;
         if(!loadoutMap.ContainsKey(originalContainerName))
         {
             //_gamblerData.logger.Error($"Container is not the correct container = {originalContainerName}");
@@ -268,11 +268,11 @@ public class Gamble(GamblerData gamblerData, string containerName)
                 Id = id,
                 ParentId = parentId,
                 SlotId = slotId,
-                Location = new Location
+                Location = new ItemLocation
                 {
                   X = 0,
                   Y = 0,
-                  R = "Vertical"  
+                  R = ItemRotation.Vertical
                 },
                 Upd = new() { StackObjectsCount = amount > 0 ? amount : 1 }
             };

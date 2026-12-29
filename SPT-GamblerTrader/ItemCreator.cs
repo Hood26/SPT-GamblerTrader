@@ -2,7 +2,7 @@ using SPT_GamblerTrader_CSharp;
 using SPTarkov.Server.Core.Models.Eft.Common.Tables;
 using SPTarkov.Server.Core.Models.Spt.Mod;
 using SPTarkov.Server.Core.Services.Modding.Custom;
-namespace HoodsEnergyDrinks_CSharp;
+namespace SPT_GamblerTrader_CSharp;
 class ItemCreator(GamblerData gamblerData)
 {
     private readonly GamblerData gamblerData = gamblerData;
@@ -20,7 +20,8 @@ class ItemCreator(GamblerData gamblerData)
                 {
                     Prefab = new Prefab
                     {
-                        Path = props.prefab
+                        Path = props.prefab,
+                        Rcid = ""
                     },
                     Name = props._name,
                     Width = props.width,
